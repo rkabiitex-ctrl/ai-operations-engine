@@ -19,9 +19,9 @@
  }
  document.getElementById("vextAuthSwitch").onclick=()=>setMode(mode==="signin"?"signup":"signin");
 
-  const startSignup=()=>{setMode("signup");document.getElementById("vextAuthEmail").focus();document.getElementById("vextAuthCard").scrollIntoView({behavior:"smooth",block:"center"})};
-  const startLogin=()=>{setMode("signin");document.getElementById("vextAuthEmail").focus();document.getElementById("vextAuthCard").scrollIntoView({behavior:"smooth",block:"center"})};
-  ["vextLandingSignup","vextHeroSignup"].forEach(id=>document.getElementById(id).addEventListener("click",startSignup));
+  const startSignup=()=>{setMode("signup");const card=document.getElementById("vextAuthCard");card.classList.add("vext-auth-visible");document.getElementById("vextAuthEmail").focus();card.scrollIntoView({behavior:"smooth",block:"center"})};
+  const startLogin=()=>{setMode("signin");const card=document.getElementById("vextAuthCard");card.classList.add("vext-auth-visible");document.getElementById("vextAuthEmail").focus();card.scrollIntoView({behavior:"smooth",block:"center"})};
+  ["vextLandingSignup","vextHeroSignup","vextNexusSignup","vextFinalSignup"].forEach(id=>document.getElementById(id).addEventListener("click",startSignup));
   ["vextLandingLogin","vextHeroLogin"].forEach(id=>document.getElementById(id).addEventListener("click",startLogin));
   document.getElementById("landingYear").textContent=new Date().getFullYear();
 
