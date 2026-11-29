@@ -1,5 +1,5 @@
 /* VEXT AI public landing page — premium futuristic treatment. App styles remain untouched. */
-#vextAuthGate{--vext-ink:#07101f;--vext-panel:#0b1729;--vext-cyan:#55dcff;--vext-cyan-soft:#a7efff;--vext-line:rgba(150,203,235,.15);--vext-muted:#9aaec5;background:var(--vext-ink);color:#f4f8ff;min-height:100vh;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+#vextAuthGate{--vext-ink:#07101f;--vext-panel:#0b1729;--vext-cyan:#55dcff;--vext-cyan-soft:#a7efff;--vext-line:rgba(150,203,235,.15);--vext-muted:#9aaec5;background:var(--vext-ink);color:#f4f8ff;min-height:100vh;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:visible;position:relative;inset:auto;z-index:auto;display:block;align-items:initial;justify-content:initial;padding:0}
 #vextAuthGate *{box-sizing:border-box}
 #vextAuthGate a{color:inherit;text-decoration:none}
 #vextAuthGate button{font:inherit;cursor:pointer}
@@ -48,7 +48,7 @@
 .vext-network-link{position:absolute;height:1px;width:28%;background:linear-gradient(90deg,transparent,rgba(85,220,255,.45),transparent);z-index:1}
 .link-one{top:27%;left:24%;transform:rotate(27deg)}.link-two{top:29%;right:21%;transform:rotate(-26deg)}.link-three{bottom:28%;left:21%;transform:rotate(-24deg)}.link-four{bottom:26%;right:20%;transform:rotate(24deg)}
 .vext-visual-bottom{bottom:19px;font-size:8px;color:#54758f}.vext-visual-bottom b{color:#8fdcf2}
-#vextAuthCard{position:absolute;right:0;top:calc(100% - 22px);width:min(390px,100%);z-index:6;padding:28px;border:1px solid rgba(135,200,233,.2);border-radius:14px;background:rgba(8,19,34,.98);box-shadow:0 25px 70px rgba(0,0,0,.42);display:none}
+#vextAuthCard{position:relative;right:auto;top:auto;grid-column:1/-1;justify-self:center;margin:12px auto 0;width:min(430px,100%);z-index:6;padding:28px;border:1px solid rgba(135,200,233,.2);border-radius:14px;background:rgba(8,19,34,.98);box-shadow:0 25px 70px rgba(0,0,0,.42);display:none}
 #vextAuthCard.vext-auth-visible{display:block}
 .vext-landing-card-label{display:flex;align-items:center;gap:9px;color:#8eb4cc;font-size:9px;font-weight:750;letter-spacing:1.6px}
 .vext-card-orbit{color:var(--vext-cyan);font-size:15px}
@@ -94,3 +94,23 @@
 @media(max-width:980px){.vext-landing-nav-links{display:none}.vext-landing-hero{grid-template-columns:1fr;gap:35px;padding-top:65px}.vext-landing-hero-copy{max-width:720px}.vext-landing-visual{min-height:430px}.vext-landing-features{grid-template-columns:repeat(2,minmax(0,1fr))}.vext-landing-nexus{grid-template-columns:1fr;gap:20px}.vext-nexus-emblem{height:270px}#vextAuthCard{position:relative;top:auto;right:auto;margin:20px 0 0;width:100%;max-width:520px}.vext-landing-proof{flex-wrap:wrap}}
 @media(max-width:600px){.vext-landing-shell{padding:0 20px}.vext-landing-nav{height:76px}.vext-landing-brand{font-size:21px}.vext-landing-nav-actions{gap:5px}.vext-landing-nav-actions button{padding:9px 10px;font-size:11px}.vext-landing-nav-actions .vext-landing-primary{padding:10px 12px}.vext-landing-hero{padding:52px 0 38px}.vext-landing-hero h1{font-size:clamp(44px,12vw,62px)}.vext-landing-lead{font-size:14px}.vext-landing-actions{display:grid;grid-template-columns:1fr}.vext-landing-cta,.vext-landing-secondary{justify-content:space-between}.vext-landing-visual{min-height:360px;border-radius:12px}.vext-visual-topline,.vext-visual-bottom{left:13px;right:13px;font-size:7px}.vext-network{inset:50px 6px 45px}.vext-network-core{width:95px;height:95px}.vext-core-symbol{font-size:30px}.vext-agent-node{width:94px;padding:9px 8px;grid-template-columns:19px 1fr;column-gap:5px}.vext-agent-node b{font-size:9px}.vext-agent-node small{font-size:7px}.node-strategy{left:0;top:8%}.node-growth{right:0;top:10%}.node-insight{left:0;bottom:10%}.node-operations{right:0;bottom:8%}.vext-landing-proof{display:grid;gap:13px;font-size:10px}.vext-landing-section{padding:65px 0}.vext-landing-features{grid-template-columns:1fr}.vext-landing-feature{min-height:205px}.vext-landing-nexus{padding:27px 20px}.vext-section-heading h2,.vext-nexus-copy h2,.vext-landing-final h2{font-size:39px}.vext-nexus-emblem{height:240px}.ring-1{width:190px;height:190px}.ring-2{width:155px;height:225px}.ring-3{width:220px;height:140px}.vext-landing-bottom{flex-wrap:wrap;justify-content:space-between}.vext-landing-bottom>span:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){#vextAuthGate *{transition:none!important;scroll-behavior:auto!important}}
+
+/* Scroll, document flow, and layout corrections */
+html:has(#vextAuthGate:not([hidden])){scroll-behavior:smooth}
+body:has(#vextAuthGate:not([hidden])){margin:0;min-height:100%;overflow-x:hidden;overflow-y:auto;background:#07101f}
+#vextAuthGate:not([hidden]){position:relative!important;inset:auto!important;z-index:auto!important;display:block!important;width:100%;height:auto!important;max-height:none!important;overflow:visible!important;align-items:initial!important;justify-content:initial!important;padding:0!important}
+#vextAuthGate .vext-landing-shell{width:100%;min-height:100vh;overflow:visible}
+#vextAuthGate .vext-landing-main{overflow:visible}
+#vextAuthGate .vext-landing-hero{min-height:0}
+#vextAuthGate #vextAuthCard{position:relative!important;inset:auto!important;grid-column:1/-1;justify-self:center;width:min(430px,100%);margin:28px auto 0;display:none}
+#vextAuthGate #vextAuthCard.vext-auth-visible{display:block}
+#vextAuthGate .vext-landing-section{scroll-margin-top:28px}
+#vextAuthGate .vext-landing-nav{position:sticky;top:0;background:rgba(7,16,31,.88);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);margin:0;z-index:20}
+#vextAuthGate .vext-landing-hero-copy{padding-right:2px}
+#vextAuthGate .vext-landing-visual{isolation:isolate}
+#vextAuthGate .vext-landing-feature{overflow:hidden}
+#vextAuthGate .vext-landing-feature:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(80,205,255,.06),transparent 42%);pointer-events:none}
+#vextAuthGate .vext-landing-nexus{position:relative}
+#vextAuthGate .vext-landing-nexus:after{content:"N / 01";position:absolute;right:22px;top:18px;font-size:9px;letter-spacing:2px;color:rgba(140,207,235,.38)}
+@media(max-width:980px){#vextAuthGate #vextAuthCard{margin-top:16px}}
+@media(max-width:600px){#vextAuthGate .vext-landing-nav{position:sticky;top:0}#vextAuthGate .vext-landing-bottom{padding-bottom:30px}#vextAuthGate .vext-landing-final{padding-bottom:70px}}
