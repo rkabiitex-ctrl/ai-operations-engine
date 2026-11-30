@@ -27,108 +27,38 @@
 <body>
 
 <div id="vextAuthGate">
- <div class="vext-landing-shell">
-  <header class="vext-landing-nav">
-   <a class="vext-landing-brand" href="./" aria-label="VEXT AI home"><i aria-hidden="true"></i> VEXT<span> AI</span></a>
-   <nav class="vext-landing-nav-links" aria-label="Main navigation">
-    <a href="#vext-vision">Platform⌄</a><a href="#vext-capabilities">Capabilities⌄</a><a href="#vext-access">VEXT NEXUS</a><a href="#vext-access">Pricing</a>
-   </nav>
-   <div class="vext-landing-nav-actions">
-    <button id="vextLandingLogin" type="button">♙ &nbsp; Sign in</button>
-    <button id="vextLandingSignup" class="vext-landing-primary" type="button">Get started <span aria-hidden="true">→</span></button>
-   </div>
-  </header>
-  <main class="vext-landing-main">
-   <section class="vext-landing-hero" id="vext-vision">
-    <div class="vext-landing-hero-copy">
-     <div class="vext-landing-eyebrow"><span class="vext-eyebrow-pulse"></span> INTELLIGENCE FOR AMBITIOUS BUSINESSES</div>
-     <h1>Intelligence that<br><span>moves business forward.</span></h1>
-     <p class="vext-landing-lead">Connect your business operations, customer relationships, and AI workflows in one powerful workspace.</p>
-     <div class="vext-landing-actions">
-      <button class="vext-landing-cta" id="vextHeroSignup" type="button">Explore VEXT AI <span aria-hidden="true">→</span></button>
-      <button class="vext-landing-secondary" id="vextHeroPlatform" type="button"><span class="vext-play" aria-hidden="true">▶</span> See the platform</button>
-     </div>
-    </div>
-    <div class="vext-landing-visual" role="img" aria-label="VEXT NEXUS luminous blue Earth with global intelligence orbits and Strategy, Growth, Operations and Insights agents">
-     <div class="vext-visual-stars"></div>
-     <svg class="vext-nexus-art" viewBox="0 0 820 480" role="presentation" aria-hidden="true">
-      <defs>
-       <radialGradient id="vxOcean" cx="34%" cy="26%" r="78%"><stop offset="0" stop-color="#8beeff"/><stop offset=".22" stop-color="#188eea"/><stop offset=".57" stop-color="#0753ae"/><stop offset=".82" stop-color="#03285f"/><stop offset="1" stop-color="#00132f"/></radialGradient>
-       <linearGradient id="vxLand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7f6ff"/><stop offset=".38" stop-color="#43baff"/><stop offset="1" stop-color="#07539f"/></linearGradient>
-       <linearGradient id="vxHorizon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#168fff" stop-opacity=".9"/><stop offset=".18" stop-color="#064d9c" stop-opacity=".75"/><stop offset="1" stop-color="#020d20" stop-opacity="0"/></linearGradient>
-       <filter id="vxGlow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-       <filter id="vxSoft"><feGaussianBlur stdDeviation="2.2"/></filter>
-       <clipPath id="vxGlobeClip"><circle cx="420" cy="215" r="145"/></clipPath>
-      </defs>
-      <ellipse cx="420" cy="460" rx="470" ry="112" fill="url(#vxHorizon)"/>
-      <path d="M0 430 Q205 360 410 400 T820 390" fill="none" stroke="#087fff" stroke-width="3" opacity=".8" filter="url(#vxGlow)"/>
-      <g fill="none" stroke="#00bfff" filter="url(#vxGlow)" opacity=".85">
-       <ellipse cx="420" cy="215" rx="245" ry="83" transform="rotate(-15 420 215)" stroke-width="2"/>
-       <ellipse cx="420" cy="215" rx="225" ry="92" transform="rotate(35 420 215)" stroke-width="2"/>
-       <ellipse cx="420" cy="215" rx="105" ry="255" transform="rotate(22 420 215)" stroke-width="1.8"/>
-       <ellipse cx="420" cy="215" rx="255" ry="112" transform="rotate(-48 420 215)" stroke-width="1.5" opacity=".7"/>
-      </g>
-      <circle cx="420" cy="215" r="151" fill="#008dff" opacity=".25" filter="url(#vxSoft)"/>
-      <circle cx="420" cy="215" r="145" fill="url(#vxOcean)" stroke="#67eaff" stroke-width="3" filter="url(#vxGlow)"/>
-      <g clip-path="url(#vxGlobeClip)" opacity=".95">
-       <path d="M282 126l25-23 37-8 19 12 33 3 14 19-11 17-24 7-7 18-23 6-15 25-20-8-11-28-22-8z" fill="url(#vxLand)"/>
-       <path d="M371 205l26 8 16 25-5 27-16 30-7 42-17 32-15-20-2-37-15-29 7-30z" fill="url(#vxLand)"/>
-       <path d="M434 105l33-19 47 8 24 18 36 5 25 24-10 21-33 4-18 22-29-6-16 16-24-11-19-25-27-9-14-22z" fill="url(#vxLand)"/>
-       <path d="M505 222l28-14 30 11 15 28-11 24-22 9-9 34-25 24-22-13-6-30-17-21 10-28z" fill="url(#vxLand)"/>
-       <path d="M333 84l17-18 22 4 9 16-14 15-23-2zM566 178l22-8 17 12-6 19-21 4z" fill="url(#vxLand)"/>
-       <g stroke="#b5f4ff" stroke-opacity=".24" stroke-width="1" fill="none">
-        <path d="M275 145Q420 195 565 115M272 185Q420 235 568 155M280 245Q420 290 560 215M300 295Q420 340 540 285"/>
-        <path d="M350 75Q300 215 350 355M395 68Q365 215 395 362M445 68Q485 215 445 362M490 85Q540 215 490 345"/>
-       </g>
-       <path d="M260 100Q420 20 580 120" stroke="#d8fbff" stroke-width="8" opacity=".12" fill="none"/>
-      </g>
-      <circle cx="420" cy="215" r="145" fill="none" stroke="#9cf4ff" stroke-width="2" opacity=".75"/>
-      <path d="M286 148Q420 70 550 148" fill="none" stroke="#d8fbff" stroke-width="2" opacity=".5"/>
-      <g fill="#dffcff" filter="url(#vxGlow)"><circle cx="297" cy="270" r="4"/><circle cx="554" cy="173" r="4"/><circle cx="435" cy="65" r="3"/><circle cx="583" cy="279" r="3"/></g>
-      <text x="420" y="218" text-anchor="middle" fill="#f4fdff" font-size="43" font-weight="800" letter-spacing="-1">VEXT</text>
-      <text x="420" y="258" text-anchor="middle" fill="#f4fdff" font-size="37" font-weight="800" letter-spacing="-1">NEXUS</text>
-      <g filter="url(#vxGlow)">
-       <ellipse cx="420" cy="408" rx="188" ry="35" fill="none" stroke="#00bfff" stroke-width="8"/>
-       <ellipse cx="420" cy="408" rx="150" ry="23" fill="none" stroke="#9af6ff" stroke-width="3"/>
-       <path d="M234 410l-36 19 28 19 194 25 194-25 28-19-36-19" fill="#03152e" stroke="#087fff" stroke-width="3"/>
-       <ellipse cx="420" cy="430" rx="224" ry="37" fill="none" stroke="#087fff" stroke-width="7"/>
-       <ellipse cx="420" cy="450" rx="258" ry="34" fill="none" stroke="#005dbb" stroke-width="8"/>
-      </g>
-     </svg>
-     <div class="vext-agent-node node-strategy"><span>▥</span><b>Strategy</b></div>
-     <div class="vext-agent-node node-growth"><span>➤</span><b>Growth</b></div>
-     <div class="vext-agent-node node-operations"><span>⚙</span><b>Operations</b></div>
-     <div class="vext-agent-node node-insight"><span>♧</span><b>Insights</b></div>
-    </div>
-    <div id="vextAuthCard">
-     <div class="vext-landing-card-label"><span class="vext-card-orbit">✦</span> YOUR VEXT WORKSPACE</div>
-     <h2 id="vextAuthHeading">Welcome back</h2>
-     <p id="vextAuthIntro">Sign in to access your VEXT AI workspace.</p>
-     <form id="vextAuthForm">
-      <label for="vextAuthEmail">Email address</label><input id="vextAuthEmail" type="email" autocomplete="email" required placeholder="you@example.com">
-      <label for="vextAuthPassword">Password</label><input id="vextAuthPassword" type="password" autocomplete="current-password" minlength="6" required placeholder="At least 6 characters">
-      <button id="vextAuthSubmit" type="submit">Sign in <span aria-hidden="true">→</span></button>
-     </form>
-     <button id="vextAuthForgot" type="button">Forgot your password?</button>
-     <div id="vextAuthMessage" role="status" aria-live="polite"></div>
-     <p class="vext-auth-switch"><span id="vextAuthSwitchText">New to VEXT AI?</span> <button id="vextAuthSwitch" type="button">Create an account</button></p>
-    </div>
-   </section>
-   <section class="vext-landing-proof" aria-label="VEXT AI platform principles">
-    <span><i>◎</i> Connected operations</span><span><i>◇</i> Human-guided AI</span><span><i>☁</i> Built to scale</span>
-   </section>
-   <section class="vext-landing-section" id="vext-capabilities">
-    <div class="vext-section-heading"><h2>One workspace. <span>Clear momentum.</span></h2></div>
-    <div class="vext-landing-features">
-     <article class="vext-landing-feature"><div class="vext-landing-feature-icon">▣</div><h3>AI Workspace</h3><p>Work smarter with powerful AI tools built for your business.</p><span class="vext-feature-arrow">›</span></article>
-     <article class="vext-landing-feature"><div class="vext-landing-feature-icon">♟</div><h3>Customer Operations</h3><p>Manage clients, capture leads and grow your revenue.</p><span class="vext-feature-arrow">›</span></article>
-     <article class="vext-landing-feature"><div class="vext-landing-feature-icon">▥</div><h3>Business Intelligence</h3><p>Get real-time insights and make data-driven decisions.</p><span class="vext-feature-arrow">›</span></article>
-    </div>
-   </section>
-   <section class="vext-landing-nexus" id="vext-access"><div class="vext-nexus-copy"><span class="vext-landing-eyebrow"><span class="vext-eyebrow-pulse"></span> MEET YOUR INTELLIGENCE COMMAND</span><h2>Many capabilities.<br><span>One connected mind.</span></h2><p>VEXT NEXUS is the coordination layer at the heart of the VEXT vision—bringing specialist intelligence together around your goals, with you in control.</p><button class="vext-landing-cta" id="vextNexusSignup" type="button">Explore VEXT AI <span aria-hidden="true">↗</span></button></div><div class="vext-nexus-emblem" aria-hidden="true"><div class="vext-emblem-ring ring-1"></div><div class="vext-emblem-ring ring-2"></div><div class="vext-emblem-ring ring-3"></div><div class="vext-emblem-core">V<span>✦</span></div><div class="vext-emblem-label">VEXT <b>NEXUS</b><small>INTELLIGENCE / COORDINATION</small></div></div></section>
-   <section class="vext-landing-final"><span class="vext-landing-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Make room for<br><span>bigger possibilities.</span></h2><button class="vext-landing-cta" id="vextFinalSignup" type="button">Get started with VEXT AI <span aria-hidden="true">↗</span></button><p>VEXT AI · Intelligence Without Limits.</p></section>
-  </main>
-  <footer class="vext-landing-bottom"><a class="vext-landing-brand" href="./">VEXT<span> AI</span></a><span>Intelligence Without Limits.</span><span>Early access · © <span id="landingYear"></span> VEXT AI</span></footer>
+ <div class="vext-reference-stage" id="vext-reference-stage">
+  <img class="vext-reference-image" src="./VEXT%20AI_%20Intelligence%20in%20Motion.png?v=43a6722" alt="VEXT AI homepage: Intelligence that moves business forward, with the VEXT NEXUS globe, connected operations and three feature cards." fetchpriority="high">
+  <nav class="vext-reference-hotspots" aria-label="Homepage navigation">
+   <a class="vext-hotspot hs-platform" href="#vext-reference-features" aria-label="Platform"></a>
+   <a class="vext-hotspot hs-capabilities" href="#vext-reference-features" aria-label="Capabilities"></a>
+   <a class="vext-hotspot hs-nexus" href="#vext-reference-features" aria-label="VEXT NEXUS"></a>
+   <a class="vext-hotspot hs-pricing" href="#vext-reference-features" aria-label="Pricing"></a>
+   <button class="vext-hotspot hs-login" id="vextLandingLogin" type="button" aria-label="Sign in"></button>
+   <button class="vext-hotspot hs-get-started" id="vextLandingSignup" type="button" aria-label="Get started"></button>
+   <button class="vext-hotspot hs-explore" id="vextHeroSignup" type="button" aria-label="Explore VEXT AI"></button>
+   <button class="vext-hotspot hs-see-platform" id="vextHeroPlatform" type="button" aria-label="See the platform"></button>
+   <button class="vext-hotspot hs-ai-workspace" id="vextFeatureWorkspace" type="button" aria-label="Open AI Workspace"></button>
+   <button class="vext-hotspot hs-customer-operations" id="vextFeatureCustomers" type="button" aria-label="Open Customer Operations"></button>
+   <button class="vext-hotspot hs-business-intelligence" id="vextFeatureIntelligence" type="button" aria-label="Open Business Intelligence"></button>
+  </nav>
+  <section id="vextAuthCard" aria-label="VEXT AI account access">
+   <div class="vext-landing-card-label"><span class="vext-card-orbit">✦</span> YOUR VEXT WORKSPACE</div>
+   <h2 id="vextAuthHeading">Welcome back</h2>
+   <p id="vextAuthIntro">Sign in to access your VEXT AI workspace.</p>
+   <form id="vextAuthForm">
+    <label for="vextAuthEmail">Email address</label><input id="vextAuthEmail" type="email" autocomplete="email" required placeholder="you@example.com">
+    <label for="vextAuthPassword">Password</label><input id="vextAuthPassword" type="password" autocomplete="current-password" minlength="6" required placeholder="At least 6 characters">
+    <button id="vextAuthSubmit" type="submit">Sign in <span aria-hidden="true">→</span></button>
+   </form>
+   <button id="vextAuthForgot" type="button">Forgot your password?</button>
+   <div id="vextAuthMessage" role="status" aria-live="polite"></div>
+   <p class="vext-auth-switch"><span id="vextAuthSwitchText">New to VEXT AI?</span> <button id="vextAuthSwitch" type="button">Create an account</button></p>
+  </section>
+  <span id="landingYear" hidden></span>
+  <button id="vextNexusSignup" type="button" hidden>Explore VEXT AI</button>
+  <button id="vextFinalSignup" type="button" hidden>Get started</button>
+  <span id="vext-reference-features" class="vext-reference-anchor" aria-hidden="true"></span>
  </div>
 </div>
 <div class="app">
