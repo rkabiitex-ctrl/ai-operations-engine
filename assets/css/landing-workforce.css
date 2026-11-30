@@ -135,3 +135,28 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
  .vext-reference-stage #vextAuthCard{position:fixed!important}
  .vext-hotspot:hover,.vext-hotspot:focus-visible{outline-width:1px}
 }
+
+
+/* Living NEXUS globe: restrained motion layered over the original reference artwork. */
+.vext-living-globe{
+ position:absolute;left:64.8%;top:17.3%;width:17.4%;height:30.5%;
+ border-radius:50%;pointer-events:none;z-index:2;overflow:hidden;
+ box-shadow:0 0 22px rgba(0,174,255,.28),0 0 48px rgba(0,119,255,.16);
+ animation:vextGlobeGlow 4.8s ease-in-out infinite;
+}
+.vext-living-globe::before{
+ content:"";position:absolute;inset:0;border-radius:50%;
+ background:radial-gradient(ellipse at 35% 27%,rgba(126,222,255,.12),transparent 38%),
+            radial-gradient(ellipse at 50% 55%,transparent 54%,rgba(0,195,255,.20) 78%,rgba(0,90,255,.04) 100%);
+ box-shadow:inset -16px -5px 26px rgba(0,5,28,.48),inset 7px 4px 18px rgba(91,214,255,.13);
+}
+.vext-globe-meridian,.vext-globe-latitude{position:absolute;left:50%;top:50%;border:1px solid rgba(93,222,255,.42);border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 8px rgba(0,191,255,.18)}
+.vext-globe-meridian{width:44%;height:100%;animation:vextMeridianSpin 7s linear infinite}
+.vext-globe-meridian.meridian-b{width:76%;height:100%;animation-duration:10s;animation-direction:reverse;opacity:.58}
+.vext-globe-latitude{width:100%;height:36%;border-left-color:transparent;border-right-color:transparent;animation:vextLatitudeDrift 8s ease-in-out infinite}
+.vext-globe-latitude.latitude-b{height:68%;animation-delay:-4s;opacity:.55}
+@keyframes vextMeridianSpin{0%{transform:translate(-50%,-50%) rotateY(0deg) scaleX(.22)}50%{transform:translate(-50%,-50%) rotateY(180deg) scaleX(1)}100%{transform:translate(-50%,-50%) rotateY(360deg) scaleX(.22)}}
+@keyframes vextLatitudeDrift{0%,100%{transform:translate(-50%,-50%) scaleY(.82);opacity:.3}50%{transform:translate(-50%,-50%) scaleY(1.16);opacity:.72}}
+@keyframes vextGlobeGlow{0%,100%{filter:brightness(1) drop-shadow(0 0 5px rgba(0,174,255,.18))}50%{filter:brightness(1.12) drop-shadow(0 0 15px rgba(0,204,255,.42))}}
+@media(max-width:700px){.vext-living-globe{left:64.8%;top:17.3%;width:17.4%;height:30.5%}}
+@media(prefers-reduced-motion:reduce){.vext-living-globe,.vext-living-globe *{animation:none!important}}
