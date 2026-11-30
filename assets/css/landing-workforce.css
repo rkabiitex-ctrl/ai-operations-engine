@@ -101,3 +101,37 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
 .vext-landing-visual .vext-agent-node>span{font-weight:800}
 @media(max-width:1050px){.vext-landing-visual{height:440px}.vext-nexus-art{inset:0}}
 @media(max-width:700px){.vext-landing-visual{height:330px;overflow:hidden}.vext-nexus-art{width:120%;height:100%;left:-10%;inset-block:0}.vext-landing-visual .vext-agent-node{min-width:108px}}
+
+
+/* Pixel-faithful reference homepage: use the user's uploaded 1648x930 artwork as the page canvas. */
+.vext-reference-stage{position:relative;width:min(100%,1648px);margin:0 auto;background:#020b1b;line-height:0;overflow:hidden;isolation:isolate}
+.vext-reference-image{display:block;width:100%;height:auto;margin:0;object-fit:contain}
+.vext-reference-hotspots{position:absolute;inset:0;z-index:5;pointer-events:none}
+.vext-hotspot{position:absolute;display:block;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;line-height:normal;cursor:pointer;pointer-events:auto;text-decoration:none}
+.vext-hotspot:hover,.vext-hotspot:focus-visible{outline:2px solid rgba(0,213,255,.85);outline-offset:1px;background:rgba(0,190,255,.06);box-shadow:0 0 18px rgba(0,190,255,.22)}
+.hs-platform{left:30.8%;top:2.6%;width:7.8%;height:5.4%}
+.hs-capabilities{left:40.9%;top:2.6%;width:8.0%;height:5.4%}
+.hs-nexus{left:51.5%;top:2.6%;width:8.0%;height:5.4%}
+.hs-pricing{left:62.0%;top:2.6%;width:5.4%;height:5.4%}
+.hs-login{left:76.4%;top:1.4%;width:9.0%;height:8.0%}
+.hs-get-started{left:86.8%;top:1.0%;width:12.4%;height:8.6%}
+.hs-explore{left:3.1%;top:49.4%;width:16.7%;height:8.4%}
+.hs-see-platform{left:21.3%;top:49.4%;width:15.8%;height:8.4%}
+.hs-ai-workspace{left:2.8%;top:83.2%;width:30.8%;height:14.0%}
+.hs-customer-operations{left:35.0%;top:83.2%;width:29.8%;height:14.0%}
+.hs-business-intelligence{left:66.0%;top:83.2%;width:31.2%;height:14.0%}
+.vext-reference-anchor{position:absolute;left:0;bottom:0;width:1px;height:1px}
+.vext-reference-stage #vextAuthCard{position:fixed!important;top:50%!important;left:50%!important;right:auto!important;bottom:auto!important;transform:translate(-50%,-50%);width:min(390px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;z-index:31!important;line-height:1.45}
+.vext-reference-stage #vextAuthCard.vext-auth-visible{display:block!important}
+.vext-reference-stage:has(#vextAuthCard.vext-auth-visible)::after{content:"";position:fixed;inset:0;background:rgba(0,5,16,.76);backdrop-filter:blur(5px);z-index:30;pointer-events:none}
+.vext-reference-stage #vextAuthCard *{line-height:inherit}
+.vext-reference-stage #vextAuthCard h2{line-height:1.2}
+.vext-reference-stage #vextAuthCard label{line-height:1.4}
+.vext-reference-stage #vextAuthCard button{line-height:1.3}
+#vextNexusSignup,#vextFinalSignup{display:none!important}
+@media(max-width:700px){
+ .vext-reference-stage{width:100%;overflow:visible}
+ .vext-reference-image{width:100%;height:auto}
+ .vext-reference-stage #vextAuthCard{position:fixed!important}
+ .vext-hotspot:hover,.vext-hotspot:focus-visible{outline-width:1px}
+}
