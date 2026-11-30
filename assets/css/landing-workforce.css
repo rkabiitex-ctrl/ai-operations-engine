@@ -221,5 +221,14 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
 .vext-artwork-start{background:linear-gradient(105deg,#08d9ec,#078bff);color:#001326;border-color:#7ceaff}
 .vext-artwork-action span{padding-left:10px}
 .vext-reference-hotspots .hs-artwork-signin{display:none}
-.vext-living-globe{display:none!important}
+.vext-living-globe{
+ display:block!important;
+ z-index:2;
+ /* Leave a transparent title band so the exact VEXT NEXUS lettering in the
+    original artwork remains visible and completely stationary above the globe. */
+ -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 39%,transparent 45%,transparent 56%,#000 62%,#000 100%);
+ mask-image:linear-gradient(to bottom,#000 0%,#000 39%,transparent 45%,transparent 56%,#000 62%,#000 100%);
+}
+.vext-living-globe canvas{opacity:.94}
+
 @media(max-width:700px){.vext-artwork-actions{gap:9px;padding:14px 12px 20px}.vext-artwork-action{min-width:0;flex:1;max-width:180px;padding:12px 10px;font-size:11px}}
