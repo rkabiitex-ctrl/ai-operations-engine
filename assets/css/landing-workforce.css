@@ -300,12 +300,8 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
   radial-gradient(circle at 32% 25%,rgba(135,237,255,.98) 0%,rgba(30,176,255,.92) 13%,rgba(0,112,235,.96) 43%,rgba(0,48,142,.98) 72%,#001a58 100%);
  border:1px solid rgba(124,231,255,.9);
  box-shadow:
-  0 0 12px rgba(0,199,255,.72),
-  0 0 30px rgba(0,144,255,.52),
-  0 0 64px rgba(0,115,255,.32),
   inset -15px -12px 30px rgba(0,5,45,.55),
   inset 8px 7px 20px rgba(155,244,255,.28);
- animation:vextOrbPulse 5.4s ease-in-out infinite;
 }
 .vext-blue-orb::before{
  content:"";
@@ -369,5 +365,5 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
  to{transform:rotate(360deg)}
 }
 @media(prefers-reduced-motion:reduce){
- .vext-blue-orb,.vext-orb-meridian,.vext-blue-orb::before{animation:none!important}
+ .vext-orb-meridian,.vext-blue-orb::before{animation:none!important}
 }
