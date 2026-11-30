@@ -9,7 +9,6 @@
     host.dataset.globeReady = "true";
 
     var root = am5.Root.new(host);
-    root._logo && root._logo.dispose();
 
     var chart = root.container.children.push(am5map.MapChart.new(root, {
       projection: am5map.geoOrthographic(),
