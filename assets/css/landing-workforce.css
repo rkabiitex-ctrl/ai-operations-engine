@@ -210,3 +210,16 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
 @media(prefers-reduced-motion:reduce){
   .vext-living-globe{animation:none!important}
 }
+
+
+/* VEXT NEXUS generated global artwork homepage treatment. */
+.vext-reference-stage{background:#020817}
+.vext-reference-image.vext-nexus-global-art{width:100%;height:auto;object-fit:contain}
+.vext-artwork-actions{position:relative;z-index:7;display:flex;justify-content:center;align-items:center;gap:14px;padding:20px 16px 26px;background:linear-gradient(180deg,#020817,#04142b);line-height:1.3}
+.vext-artwork-action{min-width:142px;padding:13px 22px;border:1px solid rgba(0,196,255,.8);border-radius:7px;background:rgba(0,26,58,.88);color:#eaf8ff;font:700 12px/1.2 inherit;letter-spacing:1.2px;cursor:pointer;box-shadow:0 0 18px rgba(0,153,255,.15)}
+.vext-artwork-action:hover,.vext-artwork-action:focus-visible{outline:none;border-color:#8ceeff;box-shadow:0 0 24px rgba(0,190,255,.38)}
+.vext-artwork-start{background:linear-gradient(105deg,#08d9ec,#078bff);color:#001326;border-color:#7ceaff}
+.vext-artwork-action span{padding-left:10px}
+.vext-reference-hotspots .hs-artwork-signin{display:none}
+.vext-living-globe{display:none!important}
+@media(max-width:700px){.vext-artwork-actions{gap:9px;padding:14px 12px 20px}.vext-artwork-action{min-width:0;flex:1;max-width:180px;padding:12px 10px;font-size:11px}}
