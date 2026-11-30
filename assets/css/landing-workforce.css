@@ -157,22 +157,25 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
  box-shadow:0 0 8px rgba(0,191,255,.22);pointer-events:none;
 }
 .vext-globe-meridian{
- width:100%;height:100%;border-left-color:rgba(93,222,255,.68);
- border-right-color:rgba(93,222,255,.68);backface-visibility:hidden;
- transform-style:preserve-3d;animation:vextMeridianSpin 12s linear infinite;
+ width:42%;height:100%;border-left-color:rgba(93,222,255,.72);
+ border-right-color:rgba(93,222,255,.72);backface-visibility:visible;
+ animation:vextMeridianSweep 5.8s linear infinite;
 }
 .vext-globe-meridian.meridian-b{
- width:72%;height:100%;animation-duration:12s;animation-delay:-6s;
- opacity:.68;border-color:rgba(75,196,255,.55);
+ width:72%;height:100%;animation-duration:5.8s;
+ animation-delay:-2.9s;opacity:.58;border-color:rgba(75,196,255,.58);
 }
 .vext-globe-latitude{
  width:100%;height:36%;border-left-color:transparent;border-right-color:transparent;
  opacity:.62;
 }
 .vext-globe-latitude.latitude-b{height:68%;opacity:.38}
-@keyframes vextMeridianSpin{
- from{transform:translate(-50%,-50%) rotateY(0deg)}
- to{transform:translate(-50%,-50%) rotateY(360deg)}
+@keyframes vextMeridianSweep{
+ 0%{transform:translate(-50%,-50%) scaleX(.10)}
+ 25%{transform:translate(-50%,-50%) scaleX(.62)}
+ 50%{transform:translate(-50%,-50%) scaleX(1)}
+ 75%{transform:translate(-50%,-50%) scaleX(.62)}
+ 100%{transform:translate(-50%,-50%) scaleX(.10)}
 }
 @keyframes vextGlobeGlow{
  0%,100%{filter:brightness(1) drop-shadow(0 0 5px rgba(0,174,255,.18))}
