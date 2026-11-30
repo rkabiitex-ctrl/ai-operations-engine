@@ -1,104 +1,93 @@
-/* VEXT AI public landing page — premium futuristic treatment. App styles remain untouched. */
-#vextAuthGate{--vext-ink:#07101f;--vext-panel:#0b1729;--vext-cyan:#55dcff;--vext-cyan-soft:#a7efff;--vext-line:rgba(150,203,235,.15);--vext-muted:#9aaec5;background:var(--vext-ink);color:#f4f8ff;min-height:100vh;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:visible}
+/* VEXT AI landing page — faithful implementation of the approved Intelligence in Motion reference. */
+:root{color-scheme:dark}
+#vextAuthGate{--vext-ink:#020d20;--vext-cyan:#08cfff;--vext-blue:#078dff;--vext-line:rgba(0,193,255,.38);background:#020d20;color:#f5f9ff;min-height:100vh;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:visible}
 #vextAuthGate *{box-sizing:border-box}
 #vextAuthGate a{color:inherit;text-decoration:none}
 #vextAuthGate button{font:inherit;cursor:pointer}
-.vext-landing-shell{max-width:1440px;margin:0 auto;padding:0 clamp(22px,5vw,76px);position:relative}
-.vext-landing-shell:before{content:"";position:absolute;inset:0 auto auto 45%;width:55%;height:800px;background:radial-gradient(ellipse at top,rgba(28,130,190,.13),transparent 65%);pointer-events:none}
-.vext-landing-nav{height:94px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--vext-line);position:relative;z-index:5}
-.vext-landing-brand{font-size:24px;font-weight:850;letter-spacing:-1.5px;display:inline-flex;align-items:center;gap:4px}
-.vext-landing-brand span{color:var(--vext-cyan)}
-.vext-landing-brand i{width:5px;height:5px;border-radius:50%;background:var(--vext-cyan);box-shadow:0 0 12px var(--vext-cyan);margin:17px 0 0 -2px}
-.vext-landing-nav-links{display:flex;gap:clamp(18px,3vw,42px);color:#a8b9cc;font-size:13px}
-.vext-landing-nav-links a:hover{color:#fff}
-.vext-landing-nav-actions{display:flex;align-items:center;gap:12px}
-.vext-landing-nav-actions button{border:1px solid transparent;background:transparent;color:#dbe8f5;padding:11px 15px;border-radius:8px;font-size:13px}
-.vext-landing-nav-actions .vext-landing-primary{background:#eaf8ff;color:#07101f;font-weight:750;padding:12px 17px}
-.vext-landing-primary span{margin-left:8px;color:#1684b2}
+.vext-landing-shell{width:100%;max-width:1680px;margin:0 auto;padding:0;position:relative;background:radial-gradient(ellipse at 77% 35%,rgba(0,91,181,.18),transparent 42%),#020d20;overflow:hidden}
+.vext-landing-nav{height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(28px,3.5vw,60px);border-bottom:1px solid rgba(0,169,255,.4);position:relative;z-index:5;background:rgba(1,10,25,.92)}
+.vext-landing-nav:after{content:"";position:absolute;left:0;bottom:-1px;width:29%;height:2px;background:linear-gradient(90deg,#00cfff,transparent);box-shadow:0 0 18px #008cff}
+.vext-landing-brand{font-size:36px;font-weight:850;letter-spacing:-1.8px;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.vext-landing-brand span{color:#04d5f4}
+.vext-landing-brand i{display:inline-block;width:54px;height:52px;background:linear-gradient(135deg,#00e3ff,#0077ff 58%,#064cb7);clip-path:polygon(0 0,44% 0,50% 35%,61% 0,100% 0,64% 100%,49% 64%,35% 100%);filter:drop-shadow(0 0 12px #00bfff)}
+.vext-landing-nav-links{display:flex;align-items:center;gap:clamp(25px,4vw,66px);color:#f0f6ff;font-size:17px}
+.vext-landing-nav-links a:hover,.vext-landing-nav-actions button:hover{color:#00d9ff}
+.vext-landing-nav-actions{display:flex;align-items:center;gap:24px}
+.vext-landing-nav-actions button{border:0;background:transparent;color:#f0f6ff;padding:12px 14px;font-size:16px;white-space:nowrap}
+.vext-landing-nav-actions .vext-landing-primary{border:1px solid #72eaff;border-radius:28px;padding:16px 28px;background:linear-gradient(110deg,#00d9f5,#087fff);color:#001126;font-weight:750;box-shadow:0 0 12px #00cfff,0 0 32px rgba(0,156,255,.48)}
+.vext-landing-primary span{margin-left:14px}
 .vext-landing-main{position:relative}
-.vext-landing-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(38px,6vw,92px);padding:clamp(58px,8vw,112px) 0 62px;position:relative}
-.vext-landing-hero-copy{max-width:600px;position:relative;z-index:2}
-.vext-landing-eyebrow{display:flex;align-items:center;gap:10px;font-size:10px;font-weight:750;letter-spacing:2.1px;color:#8da9c3;text-transform:uppercase}
-.vext-eyebrow-pulse{width:6px;height:6px;border-radius:50%;background:var(--vext-cyan);box-shadow:0 0 14px rgba(85,220,255,.8);flex:0 0 auto}
-.vext-landing-hero h1{font-size:clamp(48px,6.2vw,84px);line-height:1.02;letter-spacing:-.065em;font-weight:760;margin:25px 0 23px}
-.vext-landing-hero h1 span,.vext-section-heading h2 span,.vext-nexus-copy h2 span,.vext-landing-final h2 span{color:var(--vext-cyan);background:linear-gradient(100deg,#f4fbff 0%,#6de3ff 45%,#4aa8f2 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.vext-landing-lead{font-size:clamp(15px,1.35vw,18px);line-height:1.8;color:#a7b8cb;max-width:530px;margin:0}
-.vext-landing-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.vext-landing-cta,.vext-landing-secondary{border-radius:8px;padding:15px 19px;font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:22px;transition:transform .2s,border-color .2s,background .2s}
-.vext-landing-cta{border:1px solid #b7f2ff;background:linear-gradient(110deg,#e8faff,#a9edff);color:#07101f;box-shadow:0 7px 30px rgba(53,192,239,.12)}
-.vext-landing-cta:hover{transform:translateY(-2px);box-shadow:0 10px 34px rgba(53,192,239,.2)}
-.vext-landing-secondary{border:1px solid rgba(150,203,235,.22);background:rgba(9,22,39,.55);color:#d6e6f6}
-.vext-landing-secondary:hover{border-color:rgba(85,220,255,.5)}
-.vext-landing-note{display:flex;align-items:center;gap:9px;margin:23px 0 0;font-size:11px;color:#71869d;line-height:1.6}
-.vext-note-mark{color:var(--vext-cyan)}
-.vext-landing-visual{min-height:470px;position:relative;border:1px solid rgba(115,190,230,.17);border-radius:18px;background:linear-gradient(145deg,rgba(13,31,52,.93),rgba(5,14,27,.96));overflow:hidden;box-shadow:0 35px 90px rgba(0,0,0,.25),inset 0 1px rgba(255,255,255,.04)}
-.vext-visual-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(92,174,220,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(92,174,220,.055) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 95%)}
-.vext-visual-glow{position:absolute;width:320px;height:320px;left:50%;top:45%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(36,156,217,.19),transparent 68%);filter:blur(8px)}
-.vext-visual-topline,.vext-visual-bottom{position:absolute;left:24px;right:24px;display:flex;justify-content:space-between;gap:12px;color:#6f91ad;font-size:9px;letter-spacing:1.3px;font-weight:700}
-.vext-visual-topline{top:22px}.vext-visual-live{color:#9eddf0}.vext-visual-live i{display:inline-block;width:5px;height:5px;background:#66e7c3;border-radius:50%;margin-right:6px;box-shadow:0 0 9px #66e7c3}
-.vext-network{position:absolute;inset:54px 18px 48px;display:grid;place-items:center}
-.vext-network-orbit{position:absolute;border:1px solid rgba(79,187,234,.16);border-radius:50%;transform:rotate(-20deg)}
-.orbit-a{width:82%;height:64%}.orbit-b{width:62%;height:94%;transform:rotate(35deg);border-color:rgba(79,187,234,.1)}
-.vext-network-core{position:relative;width:122px;height:122px;border-radius:50%;border:1px solid rgba(85,220,255,.55);background:radial-gradient(circle at 35% 25%,#163b59,#071323 68%);display:flex;align-items:center;justify-content:center;flex-direction:column;box-shadow:0 0 0 10px rgba(60,172,222,.045),0 0 42px rgba(48,178,231,.16);z-index:2}
-.vext-core-symbol{font-size:38px;font-weight:850;color:#dff9ff;line-height:1;text-shadow:0 0 24px rgba(85,220,255,.5)}
-.vext-network-core strong{font-size:11px;letter-spacing:2px;margin-top:7px}.vext-network-core small{font-size:7px;color:#6ca7c6;letter-spacing:1px;margin-top:3px}
-.vext-agent-node{position:absolute;z-index:3;width:114px;padding:12px 13px;border:1px solid rgba(112,186,225,.2);border-radius:10px;background:rgba(7,19,34,.93);box-shadow:0 12px 25px rgba(0,0,0,.2);display:grid;grid-template-columns:23px 1fr;align-items:center;column-gap:7px}
-.vext-agent-node>span{grid-row:span 2;color:var(--vext-cyan);font-size:17px}.vext-agent-node b{font-size:10px;color:#e5f3ff}.vext-agent-node small{font-size:8px;color:#7895ad;margin-top:3px}
-.node-strategy{top:8%;left:8%}.node-growth{top:12%;right:5%}.node-insight{bottom:12%;left:4%}.node-operations{bottom:8%;right:5%}
-.vext-network-link{position:absolute;height:1px;width:28%;background:linear-gradient(90deg,transparent,rgba(85,220,255,.45),transparent);z-index:1}
-.link-one{top:27%;left:24%;transform:rotate(27deg)}.link-two{top:29%;right:21%;transform:rotate(-26deg)}.link-three{bottom:28%;left:21%;transform:rotate(-24deg)}.link-four{bottom:26%;right:20%;transform:rotate(24deg)}
-.vext-visual-bottom{bottom:19px;font-size:8px;color:#54758f}.vext-visual-bottom b{color:#8fdcf2}
-#vextAuthCard{position:absolute;right:0;top:calc(100% - 22px);width:min(390px,100%);z-index:6;padding:28px;border:1px solid rgba(135,200,233,.2);border-radius:14px;background:rgba(8,19,34,.98);box-shadow:0 25px 70px rgba(0,0,0,.42);display:none}
+.vext-landing-hero{min-height:484px;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);align-items:center;gap:12px;padding:42px clamp(28px,3.5vw,60px) 32px;position:relative;isolation:isolate}
+.vext-landing-hero:after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:100px;background:radial-gradient(ellipse at 68% 100%,rgba(0,123,255,.55),transparent 55%);border-bottom:1px solid #008eff}
+.vext-landing-hero-copy{max-width:810px;position:relative;z-index:2;padding-bottom:8px}
+.vext-landing-eyebrow{display:flex;align-items:center;gap:13px;font-size:18px;font-weight:650;letter-spacing:.1px;color:#e8f4ff;text-transform:uppercase}
+.vext-eyebrow-pulse{width:6px;height:27px;background:#00d5f5;box-shadow:0 0 15px #00bfff;flex:0 0 auto}
+.vext-landing-hero h1{font-size:clamp(48px,4.6vw,76px);line-height:1.02;letter-spacing:-.052em;font-weight:780;margin:27px 0 19px;color:#f7f9ff}
+.vext-landing-hero h1 span,.vext-section-heading h2 span{color:#00d5ee;background:linear-gradient(100deg,#9cf8ff,#00c9e9 55%,#078dff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.vext-landing-lead{font-size:clamp(17px,1.55vw,24px);line-height:1.48;color:#e0eaf7;max-width:730px;margin:0}
+.vext-landing-actions{display:flex;flex-wrap:wrap;gap:30px;margin-top:34px}
+.vext-landing-cta,.vext-landing-secondary{border-radius:40px;padding:17px 32px;font-size:19px;font-weight:700;display:inline-flex;align-items:center;gap:18px;transition:transform .2s,box-shadow .2s}
+.vext-landing-cta{border:1px solid #7ceaff;background:linear-gradient(105deg,#08d9ec,#078bff);color:#001326;box-shadow:0 0 20px rgba(0,187,255,.42)}
+.vext-landing-cta:hover{transform:translateY(-2px);box-shadow:0 0 32px rgba(0,187,255,.65)}
+.vext-landing-secondary{border:1px solid #00bfff;background:rgba(0,12,30,.7);color:#f3f8ff}
+.vext-play{display:grid;place-items:center;width:38px;height:38px;border:1px solid #00d7ff;border-radius:50%;color:#00d7ff;font-size:14px}
+.vext-landing-visual{height:460px;min-width:0;position:relative;overflow:hidden;background:radial-gradient(ellipse at 53% 54%,rgba(0,126,255,.24),transparent 58%),linear-gradient(180deg,rgba(0,12,29,.06),rgba(0,18,43,.3))}
+.vext-visual-stars{position:absolute;inset:0;background-image:radial-gradient(#00bfff 1px,transparent 1.5px),radial-gradient(#3b9dff 1px,transparent 1.5px);background-size:87px 91px,131px 127px;background-position:10px 20px,40px 60px;opacity:.5}
+.vext-earth-horizon{position:absolute;bottom:-190px;left:-20%;width:140%;height:290px;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at 50% 0%,rgba(26,176,255,.95),rgba(0,84,186,.46) 12%,rgba(0,31,77,.9) 34%,#020b1c 68%);box-shadow:0 -8px 28px #008dff,inset 0 10px 28px rgba(0,190,255,.4)}
+.vext-globe-scene{position:absolute;inset:0;display:grid;place-items:center;padding-bottom:15px}
+.vext-globe{width:min(270px,38vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative;z-index:2;border:2px solid rgba(85,224,255,.95);background:radial-gradient(circle at 35% 28%,rgba(53,195,255,.68),rgba(0,57,133,.82) 34%,rgba(0,9,35,.98) 72%);box-shadow:0 0 25px #00aaff,0 0 70px rgba(0,128,255,.6),inset -22px -18px 42px #000c2c,inset 12px 8px 32px rgba(124,236,255,.5);overflow:hidden}
+.vext-globe:before{content:"";position:absolute;inset:8%;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 25px,rgba(99,222,255,.2) 26px 27px),repeating-linear-gradient(90deg,transparent 0 31px,rgba(99,222,255,.18) 32px 33px);transform:rotate(-18deg);mask-image:radial-gradient(ellipse,black 50%,transparent 72%)}
+.vext-globe:after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(115deg,transparent 25%,rgba(101,228,255,.32) 48%,transparent 63%);box-shadow:inset 0 0 20px #72eaff}
+.vext-globe span{z-index:3;text-align:center;font-size:clamp(27px,3vw,45px);font-weight:850;line-height:.95;text-shadow:0 0 14px #00bfff}
+.vext-globe-orbit{position:absolute;width:88%;height:40%;border:2px solid rgba(0,193,255,.78);border-radius:50%;box-shadow:0 0 12px #008dff;z-index:3}
+.orbit-one{transform:rotate(-18deg)}.orbit-two{transform:rotate(48deg);width:75%;height:92%;border-color:rgba(0,161,255,.58)}.orbit-three{transform:rotate(-52deg);width:72%;height:94%;border-color:rgba(0,205,255,.5)}
+.vext-globe-platform{position:absolute;bottom:26px;width:min(390px,82%);height:76px;border:5px solid #087fff;border-radius:50%;transform:perspective(180px) rotateX(58deg);box-shadow:0 0 18px #00cfff,0 16px 0 -6px #03152f,0 22px 0 -7px #00aaff,0 32px 0 -9px #04142c,0 38px 0 -10px #007cff}
+.vext-globe-platform i{position:absolute;inset:12px;border:2px solid rgba(0,220,255,.8);border-radius:50%}
+.vext-agent-node{position:absolute;z-index:5;min-width:164px;padding:14px 17px;border:1px solid #00caff;border-radius:19px;background:rgba(0,18,42,.92);box-shadow:0 0 18px rgba(0,169,255,.34);display:flex;align-items:center;gap:13px}
+.vext-agent-node>span{color:#00d8ff;font-size:27px}.vext-agent-node b{font-size:17px;color:#f5f9ff}
+.node-strategy{top:12%;left:2%}.node-growth{top:12%;right:1%}.node-operations{bottom:25%;left:0}.node-insight{bottom:25%;right:0}
+#vextAuthCard{position:absolute;right:4%;top:calc(100% - 15px);width:min(390px,100%);z-index:6;padding:28px;border:1px solid rgba(0,198,255,.5);border-radius:14px;background:rgba(4,17,37,.98);box-shadow:0 25px 70px rgba(0,0,0,.55);display:none}
 #vextAuthCard.vext-auth-visible{display:block}
-.vext-landing-card-label{display:flex;align-items:center;gap:9px;color:#8eb4cc;font-size:9px;font-weight:750;letter-spacing:1.6px}
-.vext-card-orbit{color:var(--vext-cyan);font-size:15px}
-#vextAuthCard h2{font-size:27px;letter-spacing:-.8px;margin:18px 0 8px;color:#f4f8ff}
-#vextAuthCard>p{font-size:12px;line-height:1.6;color:#8fa6bd;margin:0 0 20px}
-#vextAuthForm{display:grid;gap:9px}
-#vextAuthForm label{font-size:11px;color:#c3d3e2;margin-top:8px}
-#vextAuthForm input{width:100%;background:#07111f;border:1px solid rgba(140,190,220,.2);border-radius:7px;padding:13px;color:#f3f8ff;font:inherit;font-size:13px;outline:none}
-#vextAuthForm input:focus{border-color:#55dcff;box-shadow:0 0 0 3px rgba(85,220,255,.09)}
-#vextAuthSubmit{margin-top:12px;border:0;border-radius:7px;padding:14px;background:#dff8ff;color:#07101f;font-weight:750}
-#vextAuthSubmit span{float:right}
-#vextAuthForgot,#vextAuthSwitch{border:0;background:transparent;color:#83dfff;font-size:11px;padding:12px 0}
-#vextAuthMessage{font-size:12px;color:#b4eaff;line-height:1.5}
-#vextAuthCard .vext-auth-switch{margin-top:10px!important;font-size:11px}
-.vext-landing-proof{display:flex;justify-content:space-between;gap:22px;padding:25px 0 30px;border-top:1px solid var(--vext-line);border-bottom:1px solid var(--vext-line);color:#8ba1b7;font-size:11px;letter-spacing:.3px}
-.vext-landing-proof span{display:flex;align-items:center;gap:12px}.vext-landing-proof i{font-style:normal;color:#58c9ed;font-size:9px}
-.vext-landing-section{padding:clamp(70px,9vw,120px) 0}
-.vext-section-heading h2,.vext-nexus-copy h2,.vext-landing-final h2{font-size:clamp(36px,4.8vw,62px);line-height:1.08;letter-spacing:-.055em;margin:20px 0 0}
-.vext-landing-section-intro{max-width:530px;color:#8ea4ba;line-height:1.8;font-size:14px;margin:22px 0 36px}
-.vext-landing-features{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.vext-landing-feature{position:relative;min-height:240px;padding:23px;border:1px solid var(--vext-line);border-radius:12px;background:linear-gradient(155deg,rgba(15,31,50,.85),rgba(7,17,30,.7));transition:transform .2s,border-color .2s}
-.vext-landing-feature:hover{transform:translateY(-4px);border-color:rgba(85,220,255,.35)}
-.vext-landing-feature-icon{width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(85,220,255,.2);border-radius:10px;color:var(--vext-cyan);font-size:20px;background:rgba(85,220,255,.055)}
-.vext-feature-index{display:block;font-size:8px;letter-spacing:1.4px;color:#6c8da8;margin-top:25px}
-.vext-landing-feature h3{font-size:16px;letter-spacing:-.3px;margin:10px 0}
-.vext-landing-feature p{font-size:12px;line-height:1.7;color:#8fa4ba;margin:0;max-width:250px}
-.vext-feature-arrow{position:absolute;right:22px;top:27px;color:#507b98}
-.vext-landing-nexus{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;border:1px solid rgba(95,180,222,.16);border-radius:18px;padding:clamp(30px,6vw,76px);background:radial-gradient(ellipse at 80% 50%,rgba(31,133,190,.14),transparent 48%),linear-gradient(130deg,#0c1a2d,#081321);overflow:hidden}
-.vext-nexus-copy h2{margin-bottom:20px}.vext-nexus-copy p{max-width:520px;color:#91a8be;line-height:1.8;font-size:14px;margin:0 0 27px}
+.vext-landing-card-label{display:flex;align-items:center;gap:9px;color:#8edff4;font-size:10px;font-weight:750;letter-spacing:1.6px}
+.vext-card-orbit{color:#00d5ff;font-size:15px}
+#vextAuthCard h2{font-size:27px;margin:18px 0 8px;color:#f4f8ff}
+#vextAuthCard>p{font-size:12px;line-height:1.6;color:#a9bed5;margin:0 0 20px}
+#vextAuthForm{display:grid;gap:9px}#vextAuthForm label{font-size:11px;color:#c3d3e2;margin-top:8px}
+#vextAuthForm input{width:100%;background:#07111f;border:1px solid rgba(0,190,255,.3);border-radius:7px;padding:13px;color:#f3f8ff;font:inherit;font-size:13px;outline:none}
+#vextAuthForm input:focus{border-color:#00d5ff;box-shadow:0 0 0 3px rgba(0,190,255,.1)}
+#vextAuthSubmit{margin-top:12px;border:0;border-radius:7px;padding:14px;background:linear-gradient(110deg,#00d5ee,#078cff);color:#00101f;font-weight:750}
+#vextAuthSubmit span{float:right}#vextAuthForgot,#vextAuthSwitch{border:0;background:transparent;color:#69ddff;font-size:11px;padding:12px 0}
+#vextAuthMessage{font-size:12px;color:#b4eaff;line-height:1.5}#vextAuthCard .vext-auth-switch{margin-top:10px!important;font-size:11px}
+.vext-landing-proof{min-height:84px;display:grid;grid-template-columns:repeat(3,1fr);align-items:center;border-top:1px solid #008cff;border-bottom:1px solid rgba(0,150,255,.35);background:rgba(0,17,40,.94);color:#f2f7ff;font-size:18px}
+.vext-landing-proof span{display:flex;justify-content:center;align-items:center;gap:17px;min-height:38px;border-right:1px solid rgba(0,179,255,.55)}
+.vext-landing-proof span:last-child{border:0}.vext-landing-proof i{font-style:normal;color:#00d8ff;font-size:31px}
+.vext-landing-section{padding:32px clamp(28px,3vw,50px) 70px;position:relative;background:radial-gradient(ellipse at 50% 0,rgba(0,82,165,.18),transparent 55%)}
+.vext-section-heading{text-align:center;margin:0 0 26px}
+.vext-section-heading h2{font-size:clamp(32px,3vw,46px);line-height:1.1;letter-spacing:-.04em;margin:0;color:#f5f8ff}
+.vext-landing-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.vext-landing-feature{position:relative;min-height:124px;padding:22px 70px 20px 125px;border:1px solid #00aef2;border-radius:17px;background:linear-gradient(140deg,rgba(5,27,53,.94),rgba(2,15,34,.96));box-shadow:inset 0 0 25px rgba(0,123,255,.08);display:flex;flex-direction:column;justify-content:center}
+.vext-landing-feature:hover{border-color:#35e5ff;box-shadow:0 0 22px rgba(0,168,255,.18)}
+.vext-landing-feature-icon{position:absolute;left:30px;top:50%;transform:translateY(-50%);width:55px;height:55px;display:grid;place-items:center;color:#00d8ff;font-size:48px;text-shadow:0 0 16px rgba(0,191,255,.4)}
+.vext-landing-feature h3{font-size:20px;margin:0 0 7px;letter-spacing:-.3px;color:#f7f9ff}
+.vext-landing-feature p{font-size:15px;line-height:1.5;color:#c0d0e3;margin:0}
+.vext-feature-arrow{position:absolute;right:22px;top:50%;transform:translateY(-50%);width:39px;height:39px;border:1px solid #00baff;border-radius:50%;display:grid;place-items:center;color:#00d5ff;font-size:30px;line-height:1}
+.vext-landing-nexus{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;border-top:1px solid rgba(0,158,255,.2);padding:65px clamp(30px,6vw,90px);background:linear-gradient(130deg,#06172c,#020d20);overflow:hidden}
+.vext-nexus-copy h2,.vext-landing-final h2{font-size:clamp(36px,4.5vw,62px);line-height:1.08;letter-spacing:-.055em;margin:20px 0;color:#f4f8ff}
+.vext-nexus-copy h2 span,.vext-landing-final h2 span{color:#00d5ee}.vext-nexus-copy p{max-width:520px;color:#a4bad0;line-height:1.8;font-size:14px;margin:0 0 27px}
 .vext-nexus-emblem{height:300px;position:relative;display:grid;place-items:center}
-.vext-emblem-ring{position:absolute;border:1px solid rgba(85,220,255,.22);border-radius:50%;transform:rotate(-25deg)}
-.ring-1{width:240px;height:240px}.ring-2{width:190px;height:275px;transform:rotate(55deg);border-color:rgba(85,220,255,.12)}.ring-3{width:275px;height:170px;transform:rotate(15deg);border-color:rgba(85,220,255,.1)}
-.vext-emblem-core{width:95px;height:95px;border-radius:28px;display:grid;place-items:center;background:linear-gradient(145deg,#173d5b,#081423);border:1px solid rgba(85,220,255,.6);font-size:43px;font-weight:850;box-shadow:0 0 60px rgba(41,163,219,.16);position:relative}
-.vext-emblem-core span{font-size:12px;color:var(--vext-cyan);position:absolute;right:13px;top:12px}
+.vext-emblem-ring{position:absolute;border:1px solid rgba(0,207,255,.35);border-radius:50%}
+.ring-1{width:240px;height:240px}.ring-2{width:190px;height:275px;transform:rotate(55deg)}.ring-3{width:275px;height:170px}
+.vext-emblem-core{width:95px;height:95px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#173d5b,#081423);border:1px solid #00cfff;font-size:43px;font-weight:850;box-shadow:0 0 60px rgba(0,163,255,.3)}
+.vext-emblem-core span{font-size:12px;color:#00d5ff;position:absolute;right:13px;top:12px}
 .vext-emblem-label{position:absolute;bottom:2px;text-align:center;font-size:12px;letter-spacing:2px;color:#9acfe5}.vext-emblem-label b{color:#f4fbff}.vext-emblem-label small{display:block;font-size:8px;letter-spacing:1.5px;color:#6486a1;margin-top:8px}
-.vext-landing-final{text-align:center;padding:clamp(80px,10vw,140px) 20px}
-.vext-landing-final .vext-landing-eyebrow{justify-content:center}
-.vext-landing-final h2{margin:20px 0 28px}
-.vext-landing-final p{color:#6f879f;font-size:11px;margin-top:30px}
-.vext-landing-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:27px 0;border-top:1px solid var(--vext-line);color:#6f879f;font-size:10px}
-.vext-landing-bottom .vext-landing-brand{font-size:18px;color:#e9f5ff}
-@media(min-width:1200px){.vext-landing-hero{padding-bottom:78px}.vext-landing-visual{min-height:520px}}
-@media(max-width:980px){.vext-landing-nav-links{display:none}.vext-landing-hero{grid-template-columns:1fr;gap:35px;padding-top:65px}.vext-landing-hero-copy{max-width:720px}.vext-landing-visual{min-height:430px}.vext-landing-features{grid-template-columns:repeat(2,minmax(0,1fr))}.vext-landing-nexus{grid-template-columns:1fr;gap:20px}.vext-nexus-emblem{height:270px}#vextAuthCard{position:relative;top:auto;right:auto;margin:20px 0 0;width:100%;max-width:520px}.vext-landing-proof{flex-wrap:wrap}}
-@media(max-width:600px){.vext-landing-shell{padding:0 20px}.vext-landing-nav{height:76px}.vext-landing-brand{font-size:21px}.vext-landing-nav-actions{gap:5px}.vext-landing-nav-actions button{padding:9px 10px;font-size:11px}.vext-landing-nav-actions .vext-landing-primary{padding:10px 12px}.vext-landing-hero{padding:52px 0 38px}.vext-landing-hero h1{font-size:clamp(44px,12vw,62px)}.vext-landing-lead{font-size:14px}.vext-landing-actions{display:grid;grid-template-columns:1fr}.vext-landing-cta,.vext-landing-secondary{justify-content:space-between}.vext-landing-visual{min-height:360px;border-radius:12px}.vext-visual-topline,.vext-visual-bottom{left:13px;right:13px;font-size:7px}.vext-network{inset:50px 6px 45px}.vext-network-core{width:95px;height:95px}.vext-core-symbol{font-size:30px}.vext-agent-node{width:94px;padding:9px 8px;grid-template-columns:19px 1fr;column-gap:5px}.vext-agent-node b{font-size:9px}.vext-agent-node small{font-size:7px}.node-strategy{left:0;top:8%}.node-growth{right:0;top:10%}.node-insight{left:0;bottom:10%}.node-operations{right:0;bottom:8%}.vext-landing-proof{display:grid;gap:13px;font-size:10px}.vext-landing-section{padding:65px 0}.vext-landing-features{grid-template-columns:1fr}.vext-landing-feature{min-height:205px}.vext-landing-nexus{padding:27px 20px}.vext-section-heading h2,.vext-nexus-copy h2,.vext-landing-final h2{font-size:39px}.vext-nexus-emblem{height:240px}.ring-1{width:190px;height:190px}.ring-2{width:155px;height:225px}.ring-3{width:220px;height:140px}.vext-landing-bottom{flex-wrap:wrap;justify-content:space-between}.vext-landing-bottom>span:nth-child(2){display:none}}
-@media(prefers-reduced-motion:reduce){#vextAuthGate *{transition:none!important;scroll-behavior:auto!important}}
-
-/* Landing page must not inherit the legacy fixed full-screen auth overlay. */
-html{scroll-behavior:smooth}
-body{overflow-x:hidden!important;overflow-y:auto!important;height:auto!important;min-height:100vh}
-#vextAuthGate{position:relative!important;inset:auto!important;z-index:auto!important;display:block!important;width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important;align-items:initial!important;justify-content:initial!important;padding:0!important}
-#vextAuthGate .vext-landing-shell{overflow:visible!important}
-#vextAuthGate #vextAuthCard{position:relative!important;margin:32px auto!important;display:none}
+.vext-landing-final{text-align:center;padding:85px 20px}.vext-landing-final h2{margin:20px 0 28px}.vext-landing-final p{color:#8299b1;font-size:11px;margin-top:30px}
+.vext-landing-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:27px clamp(28px,3vw,50px);border-top:1px solid rgba(0,150,255,.3);color:#8299b1;font-size:11px}
+.vext-landing-bottom .vext-landing-brand{font-size:18px;color:#e9f5ff}.vext-landing-bottom .vext-landing-brand i{width:24px;height:23px}
+html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!important;height:auto!important;min-height:100vh}
+#vextAuthGate{position:relative!important;inset:auto!important;z-index:auto!important;display:block!important;width:100%!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:0!important}
+#vextAuthGate .vext-landing-shell{overflow:hidden!important}
+#vextAuthGate #vextAuthCard{position:absolute!important;margin:0!important;display:none}
 #vextAuthGate #vextAuthCard.vext-auth-visible{display:block!important}
+@media(max-width:1050px){.vext-landing-nav-links{gap:20px;font-size:14px}.vext-landing-hero{grid-template-columns:1fr;gap:0;padding-top:42px}.vext-landing-hero-copy{max-width:780px}.vext-landing-visual{height:440px}.vext-landing-proof{font-size:15px}.vext-landing-features{gap:12px}.vext-landing-feature{padding-left:88px;padding-right:55px}.vext-landing-feature-icon{left:18px;font-size:38px}}
+@media(max-width:700px){.vext-landing-nav{height:76px;padding:0 18px}.vext-landing-brand{font-size:25px}.vext-landing-brand i{width:39px;height:38px}.vext-landing-nav-links{display:none}.vext-landing-nav-actions{gap:4px}.vext-landing-nav-actions button{font-size:12px;padding:9px}.vext-landing-nav-actions .vext-landing-primary{padding:11px 13px}.vext-landing-hero{padding:40px 18px 24px}.vext-landing-hero h1{font-size:clamp(43px,11vw,60px)}.vext-landing-eyebrow{font-size:12px}.vext-landing-lead{font-size:16px}.vext-landing-actions{gap:12px}.vext-landing-cta,.vext-landing-secondary{font-size:14px;padding:13px 19px}.vext-landing-visual{height:330px;margin-top:24px}.vext-globe{width:190px}.vext-agent-node{min-width:116px;padding:9px 10px;border-radius:12px;gap:8px}.vext-agent-node>span{font-size:19px}.vext-agent-node b{font-size:12px}.node-strategy{left:0;top:9%}.node-growth{right:0;top:9%}.node-operations{left:0;bottom:17%}.node-insight{right:0;bottom:17%}.vext-landing-proof{grid-template-columns:1fr;padding:12px 18px;gap:0}.vext-landing-proof span{justify-content:flex-start;border-right:0;border-bottom:1px solid rgba(0,179,255,.25);padding:8px 12px;font-size:14px}.vext-landing-proof span:last-child{border:0}.vext-landing-proof i{font-size:23px}.vext-landing-section{padding:35px 18px 50px}.vext-section-heading h2{font-size:32px}.vext-landing-features{grid-template-columns:1fr;gap:12px}.vext-landing-feature{min-height:116px;padding:18px 55px 18px 92px}.vext-landing-feature-icon{left:18px;font-size:38px}.vext-landing-feature h3{font-size:17px}.vext-landing-feature p{font-size:13px}.vext-feature-arrow{right:12px;width:31px;height:31px;font-size:24px}#vextAuthCard{position:relative!important;top:auto!important;right:auto!important;margin:24px auto!important;width:100%}.vext-landing-nexus{grid-template-columns:1fr;padding:40px 22px}.vext-landing-bottom{flex-wrap:wrap;padding:22px 18px}}
+@media(prefers-reduced-motion:reduce){#vextAuthGate *{transition:none!important;scroll-behavior:auto!important}}
