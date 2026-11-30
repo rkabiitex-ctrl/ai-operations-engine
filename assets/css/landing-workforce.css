@@ -198,7 +198,8 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
   background:transparent!important;
 }
 .vext-living-globe canvas{
-  filter:saturate(.88) hue-rotate(145deg) brightness(.78);
+  /* Monochrome-to-cyan tint keeps the rotating Earth in the original VEXT blue palette. */
+  filter:grayscale(1) sepia(1) saturate(5) hue-rotate(165deg) brightness(.88) contrast(1.08);
 }
 .vext-living-globe::before{
   z-index:4;
