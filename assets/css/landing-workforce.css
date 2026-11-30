@@ -282,3 +282,92 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
 @media(prefers-reduced-motion:reduce){
  .vext-reference-stage::before,.vext-reference-stage::after{animation:none!important;opacity:.55}
 }
+
+
+/* Minimal VEXT blue orb: no map, country outlines, labels or geographic texture. */
+.vext-living-globe{
+ display:block!important;
+ background:transparent!important;
+ box-shadow:none!important;
+ overflow:visible!important;
+}
+.vext-blue-orb{
+ position:absolute;
+ inset:0;
+ overflow:hidden;
+ border-radius:50%;
+ background:
+  radial-gradient(circle at 32% 25%,rgba(135,237,255,.98) 0%,rgba(30,176,255,.92) 13%,rgba(0,112,235,.96) 43%,rgba(0,48,142,.98) 72%,#001a58 100%);
+ border:1px solid rgba(124,231,255,.9);
+ box-shadow:
+  0 0 12px rgba(0,199,255,.72),
+  0 0 30px rgba(0,144,255,.52),
+  0 0 64px rgba(0,115,255,.32),
+  inset -15px -12px 30px rgba(0,5,45,.55),
+  inset 8px 7px 20px rgba(155,244,255,.28);
+ animation:vextOrbPulse 5.4s ease-in-out infinite;
+}
+.vext-blue-orb::before{
+ content:"";
+ position:absolute;
+ inset:-4%;
+ border-radius:50%;
+ background:linear-gradient(110deg,transparent 25%,rgba(178,247,255,.30) 48%,transparent 66%);
+ animation:vextOrbShine 8s linear infinite;
+}
+.vext-blue-orb::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ border-radius:50%;
+ box-shadow:inset -20px -4px 30px rgba(0,7,46,.48),inset 5px 3px 14px rgba(132,235,255,.24);
+}
+.vext-orb-meridian{
+ position:absolute;
+ top:2%;
+ bottom:2%;
+ left:50%;
+ width:55%;
+ border:1px solid rgba(153,239,255,.68);
+ border-radius:50%;
+ transform:translateX(-50%) scaleX(.12);
+ box-shadow:0 0 7px rgba(104,225,255,.55);
+ animation:vextOrbSpin 5s ease-in-out infinite;
+}
+.vext-orb-meridian-b{
+ width:82%;
+ opacity:.65;
+ animation-delay:-1.67s;
+}
+.vext-orb-meridian-c{
+ width:34%;
+ opacity:.48;
+ animation-delay:-3.33s;
+}
+.vext-orb-latitude{
+ position:absolute;
+ left:3%;
+ right:3%;
+ top:50%;
+ height:34%;
+ border-top:1px solid rgba(142,232,255,.48);
+ border-bottom:1px solid rgba(142,232,255,.48);
+ border-radius:50%;
+ transform:translateY(-50%) rotate(-14deg);
+ box-shadow:0 0 7px rgba(0,185,255,.22);
+}
+@keyframes vextOrbSpin{
+ 0%,100%{transform:translateX(-50%) scaleX(.10)}
+ 50%{transform:translateX(-50%) scaleX(1)}
+}
+@keyframes vextOrbPulse{
+ 0%,100%{filter:brightness(.94);box-shadow:0 0 10px rgba(0,199,255,.58),0 0 26px rgba(0,144,255,.4),0 0 54px rgba(0,115,255,.24),inset -15px -12px 30px rgba(0,5,45,.55),inset 8px 7px 20px rgba(155,244,255,.24)}
+ 50%{filter:brightness(1.12);box-shadow:0 0 17px rgba(0,215,255,.88),0 0 42px rgba(0,144,255,.68),0 0 78px rgba(0,115,255,.42),inset -15px -12px 30px rgba(0,5,45,.48),inset 8px 7px 20px rgba(155,244,255,.34)}
+}
+@keyframes vextOrbShine{
+ from{transform:rotate(0deg)}
+ to{transform:rotate(360deg)}
+}
+@media(prefers-reduced-motion:reduce){
+ .vext-blue-orb,.vext-orb-meridian,.vext-blue-orb::before{animation:none!important}
+}
