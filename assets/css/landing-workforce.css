@@ -304,12 +304,7 @@ html{scroll-behavior:smooth}body{overflow-x:hidden!important;overflow-y:auto!imp
   inset 8px 7px 20px rgba(155,244,255,.28);
 }
 .vext-blue-orb::before{
- content:"";
- position:absolute;
- inset:-4%;
- border-radius:50%;
- background:linear-gradient(110deg,transparent 25%,rgba(178,247,255,.30) 48%,transparent 66%);
- animation:vextOrbShine 8s linear infinite;
+ content:none;
 }
 .vext-blue-orb::after{
  content:"";
