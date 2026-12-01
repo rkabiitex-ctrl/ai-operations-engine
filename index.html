@@ -31,7 +31,17 @@
   <img class="vext-reference-image" src="./VEXT%20AI_%20Intelligence%20in%20Motion.png?v=20261130-original-globe" alt="VEXT AI — Intelligence in Motion, featuring VEXT NEXUS and its global intelligence globe." fetchpriority="high">
   <div class="vext-living-globe" id="vextLivingGlobe" role="img" aria-label="Rotating blue Earth globe behind the stationary VEXT NEXUS title"></div>
   <nav class="vext-reference-hotspots" aria-label="Homepage navigation">
-   <button class="vext-hotspot hs-artwork-signin" type="button" aria-label="Sign in" onclick="document.getElementById('vextLandingLogin').click()"></button>
+   <button class="vext-hotspot hs-platform" id="vextHeroPlatform" type="button" aria-label="Open VEXT platform sign in" data-vext-action="login"></button>
+   <button class="vext-hotspot hs-capabilities" type="button" aria-label="Explore VEXT capabilities" data-vext-action="login"></button>
+   <button class="vext-hotspot hs-nexus" id="vextNexusSignup" type="button" aria-label="Explore VEXT NEXUS" data-vext-action="signup"></button>
+   <button class="vext-hotspot hs-pricing" type="button" aria-label="View VEXT plans" data-vext-action="login"></button>
+   <button class="vext-hotspot hs-login" id="vextLandingLogin" type="button" aria-label="Sign in to VEXT AI" data-vext-action="login"></button>
+   <button class="vext-hotspot hs-get-started" id="vextLandingSignup" type="button" aria-label="Create a VEXT AI account" data-vext-action="signup"></button>
+   <button class="vext-hotspot hs-explore" type="button" aria-label="Explore VEXT AI" data-vext-action="signup"></button>
+   <button class="vext-hotspot hs-see-platform" type="button" aria-label="Open the VEXT platform" data-vext-action="login"></button>
+   <button class="vext-hotspot hs-ai-workspace" type="button" aria-label="Open AI workspace access" data-vext-action="login"></button>
+   <button class="vext-hotspot hs-customer-operations" type="button" aria-label="Open customer operations access" data-vext-action="login"></button>
+   <button class="vext-hotspot hs-business-intelligence" type="button" aria-label="Open business intelligence access" data-vext-action="login"></button>
   </nav>
   <section id="vextAuthCard" aria-label="VEXT AI account access">
    <div class="vext-landing-card-label"><span class="vext-card-orbit">✦</span> YOUR VEXT WORKSPACE</div>
@@ -47,8 +57,6 @@
    <p class="vext-auth-switch"><span id="vextAuthSwitchText">New to VEXT AI?</span> <button id="vextAuthSwitch" type="button">Create an account</button></p>
   </section>
   <span id="landingYear" hidden></span>
-  <button id="vextNexusSignup" type="button" hidden>Explore VEXT AI</button>
-  <button id="vextFinalSignup" type="button" hidden>Get started</button>
   <span id="vext-capabilities" class="vext-reference-anchor" aria-hidden="true"></span><span id="vext-reference-features" class="vext-reference-anchor" aria-hidden="true"></span>
  </div>
 </div>
