@@ -24,3 +24,7 @@
 /* Final CEO avatar cleanup: cover the entire original reference-avatar area, then place only the uploaded portrait above it */
 #dashboard .vext-dashboard-artboard:after{content:"";position:absolute;z-index:3;left:81.9%;top:0;width:5.25%;height:7.65%;background:linear-gradient(105deg,#020a1d 0%,#031027 58%,#06152b 100%);pointer-events:none}
 #dashboard .vext-dashboard-ceo-photo{position:absolute;z-index:4;left:82.9%;top:1.1%;width:3.15%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 38%;border-radius:50%;border:1.5px solid rgba(207,236,255,.9);box-shadow:0 0 0 2px rgba(5,24,48,.9),0 0 13px rgba(36,171,255,.36);pointer-events:none;user-select:none}
+
+/* Fine adjustment: extend the old-avatar cover slightly to the right; keep uploaded portrait at its normal size */
+#dashboard .vext-dashboard-artboard:after{left:81.9%;width:6.1%;top:0;height:7.65%}
+#dashboard .vext-dashboard-ceo-photo{left:82.9%;top:1.1%;width:3.15%;height:auto}
