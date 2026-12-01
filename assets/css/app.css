@@ -853,3 +853,112 @@ button:focus-visible,.nav:focus-visible{outline:2px solid #67d5f0;outline-offset
 #dashboard .snapshot-metrics strong{font-variant-numeric:tabular-nums}
 @media(max-width:700px){#dashboard .command-hero{min-height:0;padding:23px 21px;margin-bottom:13px}#dashboard .command-hero h2{font-size:clamp(25px,7vw,32px)}#dashboard .command-section-heading{margin:17px 1px 10px}#dashboard .command-stats{gap:9px;margin-bottom:14px}#dashboard .command-stat-card{padding:14px 13px}#dashboard .command-stat-card:before{left:13px;right:13px}#dashboard .command-mission{padding:15px}#dashboard .mission-metric{min-height:112px}#dashboard .command-lower-grid{margin-top:13px}}
 @media(prefers-reduced-motion:reduce){#dashboard .command-stat-card,#dashboard .mission-metric,#dashboard .mission-quick-actions button{transition:none}#dashboard .command-stat-card:hover,#dashboard .mission-metric:hover,#dashboard .mission-quick-actions button:hover{transform:none}}
+
+
+/* VEXT executive dashboard — visual recreation of the approved command-centre concept */
+#dashboard{--vext-cyan:#38d9ff;--vext-blue:#168fff;--vext-line:rgba(69,163,222,.3);--vext-panel:linear-gradient(150deg,rgba(9,28,54,.98),rgba(5,17,37,.98))}
+#dashboard .vext-executive-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(130px,.42fr) minmax(190px,.68fr);align-items:center;gap:10px;min-height:218px;margin:0 0 13px;padding:27px 30px;border:1px solid rgba(26,158,255,.55);border-radius:17px;background:radial-gradient(ellipse at 72% 52%,rgba(0,133,255,.22),transparent 32%),radial-gradient(ellipse at 15% 20%,rgba(0,82,175,.2),transparent 42%),linear-gradient(110deg,#06132d,#071b3a 58%,#06152e);box-shadow:0 0 25px rgba(0,116,255,.14),inset 0 1px rgba(255,255,255,.06);isolation:isolate}
+#dashboard .vext-executive-hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.18;background-image:radial-gradient(#7dd3fc 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(90deg,black,transparent 90%)}
+#dashboard .command-hero-copy{position:relative;z-index:2;max-width:600px}
+#dashboard .command-eyebrow{color:#5edcff;font-size:9px;letter-spacing:1.7px;font-weight:850}
+#dashboard .command-hero h2{margin:9px 0 8px;font-size:clamp(27px,3.1vw,43px);letter-spacing:-1.5px;text-shadow:0 0 25px rgba(33,157,255,.24)}
+#dashboard .command-hero p{max-width:500px;margin:0;color:#b3cce6;font-size:12px;line-height:1.65}
+#dashboard .vext-hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:17px}
+#dashboard .vext-hero-cta{display:inline-flex;align-items:center;gap:12px;padding:10px 15px;border:1px solid #16baff;border-radius:30px;background:linear-gradient(100deg,#063e76,#087bb6);color:#effaff;font-size:10px;font-weight:850;letter-spacing:.45px;box-shadow:0 0 17px rgba(0,153,255,.22)}
+#dashboard .vext-hero-cta span{font-size:16px}
+#dashboard .command-hero-status{margin:0;font-size:8px;letter-spacing:1px;color:#a7c5df}
+#dashboard .vext-hero-message{z-index:2;justify-self:center;color:#eaf7ff;font-size:clamp(14px,1.5vw,21px);font-weight:800;font-style:italic;line-height:1.4;text-align:center;text-shadow:0 0 18px rgba(28,140,255,.4)}
+#dashboard .vext-hero-message strong{display:block;color:#40d5ff}
+#dashboard .command-globe{position:relative;z-index:1;justify-self:center;width:clamp(145px,17vw,220px);height:clamp(145px,17vw,220px);margin:0;filter:drop-shadow(0 0 22px rgba(0,153,255,.42))}
+#dashboard .command-globe-core{width:76%;height:76%;border-radius:50%;display:grid;place-items:center;color:#eafaff;font-size:48px;font-weight:900;background:radial-gradient(circle at 34% 30%,#d8f8ff 0,#40bdf6 13%,#0757a2 43%,#041a43 74%,#020c20 100%);border:1px solid rgba(104,218,255,.8);box-shadow:inset -15px -13px 28px rgba(0,0,0,.55),0 0 25px rgba(0,155,255,.4)}
+#dashboard .command-globe-ring{border-color:rgba(43,180,255,.62);box-shadow:0 0 13px rgba(0,157,255,.28)}
+#dashboard .command-globe-ring.ring-one{transform:rotate(-24deg) scaleX(1.55)}
+#dashboard .command-globe-ring.ring-two{transform:rotate(53deg) scaleX(1.48)}
+#dashboard .vext-executive-stats{gap:10px;margin:0 0 13px}
+#dashboard .vext-executive-stats .command-stat-card{position:relative;overflow:hidden;min-height:91px;margin:0;padding:13px 15px 11px 65px;border-radius:13px;background:var(--vext-panel);border:1px solid var(--vext-line);box-shadow:0 7px 20px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.035)}
+#dashboard .vext-stat-top{display:flex;align-items:center;gap:9px}
+#dashboard .vext-stat-top .command-stat-icon{position:absolute;left:13px;top:16px;width:40px;height:40px;margin:0;border-radius:11px;font-size:21px}
+#dashboard .vext-stat-top .stat-title{font-size:9px;letter-spacing:.65px;color:#c5d8eb}
+#dashboard .vext-executive-stats .stat-number{margin:4px 0 0;font-size:25px;line-height:1.1}
+#dashboard .vext-executive-stats .stat-foot{font-size:9px;color:#8faac5}
+#dashboard .vext-stat-clients{border-color:rgba(27,151,255,.48)!important}
+#dashboard .vext-stat-invoices{border-color:rgba(140,88,255,.45)!important}
+#dashboard .vext-stat-revenue{border-color:rgba(28,211,133,.4)!important}
+#dashboard .vext-stat-paid{border-color:rgba(244,184,54,.45)!important}
+#dashboard .vext-stat-clients .command-stat-icon{background:rgba(0,140,255,.18);color:#31c9ff}
+#dashboard .vext-stat-invoices .command-stat-icon{background:rgba(139,92,246,.2);color:#b79aff}
+#dashboard .vext-stat-revenue .command-stat-icon{background:rgba(34,197,94,.16);color:#4ade80}
+#dashboard .vext-stat-paid .command-stat-icon{background:rgba(234,179,8,.17);color:#facc15}
+#dashboard .vext-dashboard-main-grid{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:12px;align-items:stretch}
+#dashboard .vext-performance-card,#dashboard .vext-nexus-card,#dashboard .vext-workforce-card,#dashboard .vext-activity-card,#dashboard .vext-quick-actions-card{min-width:0;margin:0;padding:17px;border:1px solid var(--vext-line);border-radius:15px;background:var(--vext-panel);box-shadow:0 9px 25px rgba(0,0,0,.15),inset 0 1px rgba(255,255,255,.035)}
+#dashboard .vext-panel-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}
+#dashboard .vext-panel-heading h2{margin:4px 0 0;font-size:16px;letter-spacing:-.25px}
+#dashboard .vext-panel-tag{padding:6px 8px;border:1px solid rgba(52,168,230,.25);border-radius:20px;color:#7ddcff;font-size:8px;letter-spacing:.7px;white-space:nowrap}
+#dashboard .vext-performance-card .dashboard-snapshot{min-height:130px;padding:8px 0 13px}
+#dashboard .snapshot-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#dashboard .snapshot-metrics>div{padding:15px;border:1px solid rgba(78,156,211,.2);border-radius:10px;background:rgba(4,15,32,.65)}
+#dashboard .snapshot-metrics span{font-size:10px;color:#93abc4}
+#dashboard .snapshot-metrics strong{display:block;margin-top:7px;font-size:24px;color:#f1f8ff}
+#dashboard .snapshot-progress{height:8px;margin:13px 3px 7px;border-radius:20px;background:#1a2c43;overflow:hidden}
+#dashboard .snapshot-progress>div{height:100%}
+#dashboard .snapshot-progress span{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#168fff,#28d7ff);box-shadow:0 0 12px rgba(31,180,255,.35)}
+#dashboard .snapshot-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#9bb3ca;font-size:9px}
+#dashboard .snapshot-note{font-size:9px;margin:8px 0 0}
+#dashboard .vext-client-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;border-top:1px solid rgba(93,151,194,.17)}
+#dashboard .vext-client-heading h3{margin:4px 0;font-size:13px}
+#dashboard .vext-client-heading button{padding:7px 9px;font-size:9px}
+#dashboard .dashboard-recent-list{display:grid}
+#dashboard .dashboard-client-row{display:flex;align-items:center;gap:9px;min-width:0;padding:9px 0;border-bottom:1px solid rgba(105,150,190,.12)}
+#dashboard .dashboard-client-info{flex:1;min-width:0}
+#dashboard .dashboard-client-info strong{display:block;font-size:10px}
+#dashboard .dashboard-client-info span,#dashboard .dashboard-client-date{font-size:9px;color:#8fa9c2;overflow-wrap:anywhere}
+#dashboard .dashboard-client-avatar{width:29px;height:29px;flex-basis:29px;font-size:11px}
+#dashboard .vext-nexus-card .mission-control-head{align-items:flex-start;gap:10px;margin-bottom:13px}
+#dashboard .vext-nexus-card .mission-control-head h2{font-size:15px;letter-spacing:.75px;margin:5px 0}
+#dashboard .vext-nexus-card .mission-control-head p{font-size:10px;line-height:1.5;margin:0}
+#dashboard .vext-nexus-card .mission-control-head button{padding:8px 10px;font-size:9px;white-space:nowrap}
+#dashboard .vext-nexus-card .mission-control-metrics{gap:8px}
+#dashboard .vext-nexus-card .mission-metric{min-height:100px;padding:11px;border-radius:11px}
+#dashboard .vext-nexus-card .mission-metric strong{font-size:23px}
+#dashboard .vext-nexus-card .mission-metric-name{font-size:10px}
+#dashboard .vext-nexus-card .mission-metric small{font-size:9px}
+#dashboard .vext-nexus-card .mission-control-lower{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:9px;margin-top:10px}
+#dashboard .vext-nexus-card .mission-control-recent,#dashboard .vext-nexus-card .mission-quick-actions{min-width:0;padding:11px;border-radius:10px}
+#dashboard .vext-nexus-card .mission-recent-heading h3,#dashboard .vext-nexus-card .mission-quick-actions h3{font-size:12px}
+#dashboard .vext-nexus-card .mission-recent-row{gap:8px;padding:9px 0}
+#dashboard .vext-nexus-card .mission-recent-row strong{font-size:9px}
+#dashboard .vext-nexus-card .mission-recent-row span{font-size:8px}
+#dashboard .vext-nexus-card .mission-quick-actions button{gap:7px;padding:9px 3px}
+#dashboard .vext-nexus-card .mission-quick-actions button strong{font-size:9px}
+#dashboard .vext-nexus-card .mission-quick-actions button small{font-size:8px}
+#dashboard .vext-dashboard-bottom-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.15fr);gap:12px;margin-top:12px}
+#dashboard .vext-workforce-status{display:inline-flex;align-items:center;gap:6px;color:#69e6a1;font-size:8px;white-space:nowrap}
+#dashboard .vext-workforce-status i{width:7px;height:7px;border-radius:50%;background:#36df88;box-shadow:0 0 10px #36df88}
+#dashboard .vext-workforce-visual{display:flex;align-items:center;gap:13px;min-height:133px}
+#dashboard .vext-workforce-visual>div:last-child{min-width:0}
+#dashboard .vext-workforce-visual strong{font-size:12px}
+#dashboard .vext-workforce-visual p{font-size:10px;line-height:1.5;color:#9bb2c9;margin:6px 0 10px}
+#dashboard .vext-workforce-visual button{padding:8px 10px;font-size:8px}
+#dashboard .vext-robot-orbit{flex:0 0 92px;width:92px;height:92px;display:grid;place-items:center;border:1px solid rgba(38,177,255,.45);border-radius:50%;background:radial-gradient(circle,rgba(22,144,255,.22),rgba(2,19,45,.2) 68%);box-shadow:0 0 24px rgba(0,138,255,.16),inset 0 0 20px rgba(0,153,255,.1)}
+#dashboard .vext-robot-head{position:relative;width:57px;height:65px;border:2px solid #53caff;border-radius:22px 22px 18px 18px;background:linear-gradient(145deg,#e8f8ff,#6b9fca 48%,#163b68);box-shadow:inset -8px -5px 10px #0a2851,0 0 15px rgba(0,160,255,.45)}
+#dashboard .vext-robot-head:before{content:"";position:absolute;left:8px;right:8px;top:20px;height:17px;border-radius:12px;background:#031a39;border:1px solid #47c9ff}
+#dashboard .vext-robot-head i{position:absolute;z-index:2;top:26px;width:7px;height:5px;border-radius:50%;background:#39e4ff;box-shadow:0 0 9px #00cfff}
+#dashboard .vext-robot-head i:first-child{left:17px}
+#dashboard .vext-robot-head i:nth-child(2){right:17px}
+#dashboard .vext-robot-head span{position:absolute;left:25px;top:-10px;width:7px;height:12px;border-radius:5px;background:#6edcff;box-shadow:0 0 9px #20baff}
+#dashboard .vext-workforce-footer{display:flex;gap:7px;flex-wrap:wrap;padding-top:10px;border-top:1px solid rgba(91,152,193,.15)}
+#dashboard .vext-workforce-footer span{padding:5px 7px;border:1px solid rgba(74,157,209,.18);border-radius:20px;color:#8fb4d1;font-size:8px}
+#dashboard .vext-activity-card .command-activity-table{max-height:160px;overflow:auto}
+#dashboard .vext-activity-card .command-activity-row{display:flex;align-items:center;gap:9px;padding:10px 1px;border-bottom:1px solid rgba(96,146,188,.13)}
+#dashboard .vext-activity-card .command-activity-message{flex:1;font-size:10px}
+#dashboard .vext-activity-card .command-activity-time{font-size:8px;color:#8fa9c2;white-space:nowrap}
+#dashboard .vext-quick-rocket{font-size:21px;color:#48d7ff}
+#dashboard .vext-quick-action-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#dashboard .vext-quick-action-grid button{display:flex;min-width:0;min-height:68px;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding:9px 5px;border:1px solid rgba(45,147,222,.45);border-radius:10px;background:linear-gradient(145deg,#102d51,#0a1d39);color:#dff5ff;box-shadow:inset 0 1px rgba(255,255,255,.04);transition:transform .18s,border-color .18s,background .18s}
+#dashboard .vext-quick-action-grid button:hover{transform:translateY(-2px);border-color:#35caff;background:linear-gradient(145deg,#153e68,#0d2848)}
+#dashboard .vext-quick-action-grid button>span{font-size:18px;color:#45d4ff}
+#dashboard .vext-quick-action-grid button strong{font-size:8px;text-align:center}
+@media(max-width:1120px){#dashboard .vext-dashboard-main-grid{grid-template-columns:1fr}#dashboard .vext-dashboard-bottom-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#dashboard .vext-quick-actions-card{grid-column:1/-1}}
+@media(max-width:760px){#dashboard .vext-executive-hero{grid-template-columns:minmax(0,1fr) 130px;min-height:0;padding:20px;gap:5px}#dashboard .vext-hero-message{display:none}#dashboard .command-globe{width:125px;height:125px}#dashboard .command-hero h2{font-size:27px}#dashboard .vext-dashboard-bottom-grid{grid-template-columns:1fr}#dashboard .vext-quick-actions-card{grid-column:auto}#dashboard .vext-nexus-card .mission-control-lower{grid-template-columns:1fr}}
+@media(max-width:480px){#dashboard .vext-executive-hero{grid-template-columns:minmax(0,1fr) 90px;padding:16px}#dashboard .command-globe{width:88px;height:88px}#dashboard .vext-hero-cta{font-size:8px;padding:9px 10px}#dashboard .command-hero-status{display:none}#dashboard .vext-executive-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#dashboard .vext-executive-stats .command-stat-card{padding:11px 8px 10px 49px;min-height:83px}#dashboard .vext-stat-top .command-stat-icon{left:8px;top:15px;width:32px;height:32px;font-size:17px}#dashboard .vext-executive-stats .stat-number{font-size:20px}#dashboard .vext-stat-top .stat-title{font-size:8px}#dashboard .snapshot-metrics{grid-template-columns:1fr 1fr}#dashboard .snapshot-metrics>div{padding:11px}#dashboard .snapshot-metrics strong{font-size:18px}#dashboard .vext-workforce-visual{align-items:flex-start}#dashboard .vext-robot-orbit{flex-basis:75px;width:75px;height:75px}#dashboard .vext-robot-head{transform:scale(.8)}}
+@media(prefers-reduced-motion:reduce){#dashboard .vext-quick-action-grid button{transition:none}#dashboard .vext-quick-action-grid button:hover{transform:none}}
