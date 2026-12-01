@@ -87,7 +87,7 @@ async function syncWorkspaceNow(){
   if(!vextPreserveRecoveryCheckpoint)saveWorkspaceRecovery(workspaceSnapshot(),"Last successfully synced workspace");
   setWorkspaceSyncStatus("Cloud synced");
  }catch(error){
-  setWorkspaceSyncStatus("Saved on this device · cloud sync needs attention",true);
+  setWorkspaceSyncStatus("Saved locally · cloud sync failed: "+(error?.message||"Unknown connection error"),true);
   console.error("VEXT AI cloud sync:",error);
  }finally{
   vextWorkspaceSyncBusy=false;
@@ -751,7 +751,7 @@ window.vextActivateUserData=async function(user){
  try{await vextWorkspaceLoadPromise}
  catch(error){
   vextWorkspaceReady=false;
-  setWorkspaceSyncStatus("Saved locally · cloud connection needs attention",true);
+  setWorkspaceSyncStatus("Saved locally · workspace load failed: "+(error?.message||"Unknown connection error"),true);
   console.error("VEXT AI workspace load:",error);
  }
  finally{vextWorkspaceLoadPromise=null}
