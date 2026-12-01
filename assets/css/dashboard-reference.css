@@ -1,144 +1,15 @@
-/* VEXT AI Global Command Centre — reference-led dashboard styling */
-:root{--vext-ref-bg:#020a1d;--vext-ref-panel:#061630;--vext-ref-panel2:#0a2144;--vext-ref-border:rgba(35,142,235,.48);--vext-ref-cyan:#28d5ff;--vext-ref-blue:#167fff;--vext-ref-muted:#a9c3df}
-body{background:#02091a}
-.app{background:#02091a;min-height:100vh}
-.sidebar{box-sizing:border-box;flex:0 0 212px;width:212px;height:100vh;position:sticky;top:0;overflow-y:auto;overflow-x:hidden;padding:16px 10px 14px;background:linear-gradient(180deg,#030b20 0%,#04122a 58%,#020a1b 100%);border-right:1px solid rgba(25,129,218,.42);box-shadow:inset -1px 0 rgba(56,183,255,.08)}
-.sidebar::-webkit-scrollbar{width:5px}.sidebar::-webkit-scrollbar-thumb{background:#173a63;border-radius:9px}
-.brand{display:flex;align-items:center;gap:9px;margin:2px 0 3px;font-size:27px;font-weight:900;letter-spacing:-1.2px;color:#f5faff;text-shadow:0 0 16px rgba(33,190,255,.18)}
-.brand:before{content:"";flex:0 0 38px;width:38px;height:47px;background:linear-gradient(150deg,#75f3ff,#10a9ff 62%,#0866c6);clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 0 8px rgba(20,186,255,.48))}
-.brand span{color:#36d7ff}
-.tagline{margin:0 0 17px 47px;font-size:8px;letter-spacing:.5px;color:#c1d8f2;white-space:nowrap}
-.workspace-switcher{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin:0 0 12px;border:1px solid rgba(50,137,210,.24);border-radius:9px;background:rgba(4,16,37,.75)}
-.workspace-switch{min-width:0;padding:7px 4px;border:1px solid transparent;border-radius:6px;font-size:8px;letter-spacing:.35px;font-weight:800;color:#93b5d7;background:transparent}
-.workspace-switch.active{color:#e8faff;background:linear-gradient(110deg,#0755a6,#087fcb);border-color:rgba(68,202,255,.65);box-shadow:0 0 12px rgba(0,145,255,.2)}
-.nav-label{margin:14px 8px 6px;font-size:8px;letter-spacing:1.15px;color:#5f91c2;font-weight:800}
-.nav{display:flex;align-items:center;min-height:34px;margin:2px 0;padding:8px 10px;border:1px solid transparent;border-radius:8px;color:#c5d7eb;font-size:11px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:background .18s,border-color .18s,color .18s}
-.nav:hover{background:rgba(13,72,131,.42);color:#f4fbff;border-color:rgba(35,164,255,.2)}
-.nav.active{color:#ecfbff;background:linear-gradient(100deg,rgba(0,119,255,.82),rgba(13,73,157,.64));border:1px solid rgba(49,184,255,.35);border-left:1px solid rgba(49,184,255,.35);box-shadow:0 0 14px rgba(0,117,255,.17)}
-.sidebar-bottom{margin:18px 2px 0;padding:12px 8px 4px;border-top:1px solid rgba(42,124,190,.32);font-size:9px;color:#7da6ce}
-.sidebar-bottom .pill{display:inline-flex;padding:6px 8px;border:1px solid rgba(46,226,128,.35);border-radius:20px;background:rgba(12,118,67,.14);color:#4be78e;font-size:8px;letter-spacing:.4px}
-.sidebar-bottom p{margin:7px 0}
-main:has(#dashboard.active){box-sizing:border-box;max-width:none;margin:0;min-width:0;padding:0 12px 12px;background:radial-gradient(ellipse at 65% 0,rgba(0,93,187,.09),transparent 34%),#02091a}
-main:has(#dashboard.active) .topbar{position:sticky;top:0;z-index:30;box-sizing:border-box;height:72px;min-height:72px;margin:0 -12px 0;padding:0 17px;flex-wrap:nowrap;gap:14px;border-bottom:1px solid rgba(36,138,223,.45);background:rgba(2,10,28,.97);backdrop-filter:blur(16px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
-main:has(#dashboard.active) .topbar>div:first-of-type{flex:0 0 205px;min-width:0}
-main:has(#dashboard.active) #pageTitle{display:none}
-main:has(#dashboard.active) #workspaceSubtitle{font-size:0;line-height:1}
-main:has(#dashboard.active) #workspaceSubtitle:before{content:"◉  Global Edition  ⌄";font-size:14px;font-weight:600;color:#d7e8fb;white-space:nowrap}
-main:has(#dashboard.active) .topbar:after{content:"Innovate  ·  Automate  ·  Grow";position:absolute;left:50%;transform:translateX(-50%);color:#2bd4ff;font-size:clamp(14px,1.65vw,23px);font-weight:700;font-style:italic;letter-spacing:.15px;white-space:nowrap;text-shadow:0 0 16px rgba(0,184,255,.16);pointer-events:none}
-main:has(#dashboard.active) .top-actions{flex:0 0 auto;margin-left:auto;gap:10px;flex-wrap:nowrap}
-main:has(#dashboard.active) #workspaceSyncStatus,main:has(#dashboard.active) .currency{display:none}
-main:has(#dashboard.active) .notification-bell{position:relative;width:42px;height:42px;padding:0;border:0;background:transparent;color:#a9dfff;font-size:26px}
-main:has(#dashboard.active) #notificationCount{position:absolute;top:0;right:0;min-width:17px;height:17px;padding:0 4px;border-radius:10px;background:#f43f5e;color:white;font-size:10px;line-height:17px}
-main:has(#dashboard.active) .profile{display:flex;align-items:center;min-height:42px;padding:7px 12px;border:0;border-left:1px solid rgba(55,136,202,.28);border-radius:0;color:#edf6ff;font-size:12px;white-space:nowrap}
-main:has(#dashboard.active) .mobile-nav-toggle{display:none}
-#dashboard{padding-top:0;color:#edf6ff}
-#dashboard .card{box-sizing:border-box;margin:0;min-width:0;border:1px solid var(--vext-ref-border);border-radius:14px;background:linear-gradient(145deg,rgba(5,24,53,.98),rgba(3,15,36,.98));box-shadow:0 8px 22px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.035)}
-#dashboard .vext-reference-hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(310px,1.12fr) minmax(290px,1fr) minmax(205px,.72fr);align-items:center;gap:10px;min-height:222px;margin:0 0 12px;padding:16px 28px;border:1px solid rgba(31,154,255,.64);border-radius:17px;background:radial-gradient(ellipse at 52% 80%,rgba(0,128,255,.22),transparent 36%),radial-gradient(ellipse at 95% 55%,rgba(0,85,190,.2),transparent 40%),linear-gradient(112deg,#04122d 0%,#03102a 52%,#041b3d 100%);box-shadow:0 0 22px rgba(0,119,255,.16),inset 0 1px rgba(255,255,255,.05)}
-#dashboard .vext-reference-hero:before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background-image:radial-gradient(rgba(124,197,255,.65) .8px,transparent 1.3px),radial-gradient(rgba(25,132,255,.65) 1px,transparent 1.5px);background-size:28px 28px,53px 53px;background-position:0 0,15px 12px;opacity:.35}
-#dashboard .vext-reference-hero:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:linear-gradient(90deg,transparent,#159fff 16%,#56edff 52%,#168dff 83%,transparent);box-shadow:0 0 18px #008cff;pointer-events:none}
-#dashboard .vext-reference-hero-copy{position:relative;z-index:3;min-width:0}
-#dashboard .vext-reference-hero-copy h2{margin:0 0 0;font-size:clamp(40px,4.1vw,67px);line-height:.98;letter-spacing:-2.5px;color:#f6fbff;text-shadow:0 0 22px rgba(21,145,255,.3)}
-#dashboard .vext-reference-subtitle{display:block;margin:6px 0 8px;font-size:clamp(14px,1.55vw,24px);line-height:1.05;letter-spacing:.4px;color:#eef7ff;font-style:italic;font-weight:850}
-#dashboard .vext-reference-hero-copy p{margin:10px 0 15px;color:#d0e0f4;font-size:clamp(11px,1.05vw,16px);font-style:italic}
-#dashboard .vext-hero-cta{display:inline-flex;align-items:center;gap:12px;padding:10px 16px;border:1px solid #28caff;border-radius:25px;background:linear-gradient(100deg,rgba(0,68,142,.95),rgba(0,124,207,.92));color:#f2fbff;font-size:12px;font-weight:800;box-shadow:0 0 15px rgba(0,155,255,.3),inset 0 1px rgba(255,255,255,.16)}
-#dashboard .vext-hero-cta b{font-size:17px;color:#44e1ff}
-#dashboard .vext-reference-earth{position:absolute;z-index:1;left:57%;top:50%;width:min(43%,480px);height:430px;transform:translate(-50%,-50%);pointer-events:none;overflow:visible}
-#dashboard .vext-earth-atmosphere{position:absolute;left:50%;top:50%;width:300px;height:300px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(0,144,255,.1) 44%,rgba(0,179,255,.18) 58%,rgba(0,101,255,.04) 72%,transparent 75%);box-shadow:0 0 35px rgba(0,144,255,.22)}
-#dashboard .vext-earth-sphere{position:absolute;left:50%;top:50%;width:235px;height:235px;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;border:1px solid rgba(104,221,255,.8);background:radial-gradient(ellipse at 33% 24%,rgba(162,226,255,.9) 0,rgba(30,137,220,.5) 15%,transparent 35%),radial-gradient(ellipse at 62% 60%,#0b63a6 0,#063c79 42%,#021a43 73%,#010b23 100%);box-shadow:inset -25px -18px 35px rgba(0,0,0,.65),inset 13px 9px 20px rgba(93,213,255,.32),0 0 22px rgba(0,148,255,.5)}
-#dashboard .vext-earth-sphere:before{content:"";position:absolute;inset:0;border-radius:50%;opacity:.9;background:radial-gradient(ellipse at 34% 34%,#9ed38e 0 7%,transparent 8%),radial-gradient(ellipse at 44% 48%,#8abf7c 0 13%,transparent 14%),radial-gradient(ellipse at 62% 30%,#b2d89b 0 10%,transparent 11%),radial-gradient(ellipse at 65% 58%,#7fbb83 0 8%,transparent 9%),radial-gradient(ellipse at 28% 62%,#69a87a 0 7%,transparent 8%),linear-gradient(130deg,transparent 20%,rgba(116,198,255,.2) 45%,transparent 70%);filter:drop-shadow(0 0 3px rgba(80,207,255,.45))}
-#dashboard .vext-earth-sphere:after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 25px,rgba(116,208,255,.13) 26px 27px),repeating-linear-gradient(90deg,transparent 0 28px,rgba(116,208,255,.12) 29px 30px),radial-gradient(circle at 32% 28%,transparent 48%,rgba(0,0,0,.62) 78%);mix-blend-mode:screen}
-#dashboard .vext-earth-orbit{position:absolute;left:50%;top:50%;width:350px;height:112px;transform:translate(-50%,-50%) rotate(-13deg);border:2px solid rgba(26,171,255,.8);border-radius:50%;box-shadow:0 0 10px rgba(0,151,255,.4),inset 0 0 10px rgba(0,151,255,.16)}
-#dashboard .vext-earth-orbit.orbit-b{width:390px;height:96px;transform:translate(-50%,-50%) rotate(19deg);border-color:rgba(39,135,255,.62)}
-#dashboard .vext-earth-orbit.orbit-c{width:315px;height:148px;transform:translate(-50%,-50%) rotate(72deg);border-color:rgba(54,190,255,.44)}
-#dashboard .vext-earth-star{position:absolute;width:5px;height:5px;border-radius:50%;background:#e5fbff;box-shadow:0 0 12px 3px #21aaff}
-#dashboard .vext-earth-star.star-a{left:13%;top:42%}#dashboard .vext-earth-star.star-b{right:11%;top:27%}#dashboard .vext-earth-star.star-c{right:27%;bottom:16%}
-#dashboard .vext-reference-hero-message{position:relative;z-index:3;justify-self:end;max-width:240px;text-align:center;color:#f1f8ff;font-size:clamp(15px,1.55vw,25px);line-height:1.28;font-weight:850;font-style:italic;text-shadow:0 0 15px rgba(20,126,255,.3)}
-#dashboard .vext-reference-hero-message strong{display:block;color:#31d8ff}
-#dashboard .vext-reference-hero-message span{display:block;width:76%;height:16px;margin:6px auto 0;border-top:2px solid #159dff;border-radius:50%;transform:rotate(-7deg);box-shadow:0 -4px 12px rgba(0,136,255,.2)}
-#dashboard .vext-reference-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:0 0 13px}
-#dashboard .vext-reference-stat{position:relative;display:flex;align-items:center;gap:12px;min-height:88px;padding:12px 14px;overflow:hidden;border-radius:13px}
-#dashboard .vext-reference-stat:after{content:"";position:absolute;right:0;top:0;width:44%;height:100%;opacity:.25;background:linear-gradient(135deg,transparent,rgba(0,152,255,.16));pointer-events:none}
-#dashboard .vext-ref-stat-icon{flex:0 0 54px;width:54px;height:54px;display:grid;place-items:center;border:1px solid rgba(48,168,255,.5);border-radius:13px;background:linear-gradient(145deg,rgba(0,109,255,.25),rgba(0,32,89,.5));color:#28d7ff;font-size:28px;box-shadow:0 0 15px rgba(0,113,255,.15),inset 0 1px rgba(255,255,255,.08)}
-#dashboard .vext-ref-stat-copy{position:relative;z-index:1;display:grid;gap:3px;min-width:0}
-#dashboard .vext-ref-stat-copy>span{font-size:11px;color:#d1e2f5;white-space:nowrap}
-#dashboard .vext-ref-stat-copy strong{font-size:27px;line-height:1.05;font-weight:850;letter-spacing:-.6px;color:#f4f9ff}
-#dashboard .vext-ref-stat-copy small{font-size:9px;color:#81a8d0}
-#dashboard .vext-reference-stat.clients{border-color:rgba(31,149,255,.52)}
-#dashboard .vext-reference-stat.invoices{border-color:rgba(143,89,255,.52)}
-#dashboard .vext-reference-stat.invoices .vext-ref-stat-icon{color:#c09aff;border-color:rgba(160,95,255,.65);background:linear-gradient(145deg,rgba(114,38,255,.28),rgba(35,11,93,.55))}
-#dashboard .vext-reference-stat.revenue{border-color:rgba(22,217,125,.5)}
-#dashboard .vext-reference-stat.revenue .vext-ref-stat-icon{color:#4cff9d;border-color:rgba(28,226,125,.65);background:linear-gradient(145deg,rgba(0,186,92,.3),rgba(0,67,45,.55))}
-#dashboard .vext-reference-stat.collected{border-color:rgba(243,186,47,.52)}
-#dashboard .vext-reference-stat.collected .vext-ref-stat-icon{color:#ffe36b;border-color:rgba(255,195,40,.7);background:linear-gradient(145deg,rgba(231,164,0,.32),rgba(87,50,0,.55))}
-#dashboard .vext-sparkline{position:absolute;right:8px;bottom:8px;width:28%;height:36px;opacity:.75;fill:none;stroke:#32baff;stroke-width:2}
-#dashboard .vext-reference-stat.invoices .vext-sparkline{stroke:#a877ff}#dashboard .vext-reference-stat.revenue .vext-sparkline{stroke:#2eea91}#dashboard .vext-reference-stat.collected .vext-sparkline{stroke:#ffd04a}
-#dashboard .vext-reference-middle{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:12px;align-items:stretch;margin-bottom:12px}
-#dashboard .vext-reference-performance,#dashboard .vext-reference-nexus{min-height:275px;padding:14px 16px;overflow:hidden}
-#dashboard .vext-ref-panel-head{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:9px}
-#dashboard .vext-ref-panel-head h2{display:flex;align-items:center;gap:9px;margin:0;font-size:16px;font-weight:850;letter-spacing:-.3px;color:#f2f8ff}
-#dashboard .vext-ref-panel-head h2>span{font-size:23px;color:#28d5ff;text-shadow:0 0 11px rgba(0,175,255,.35)}
-#dashboard .vext-chart-periods{display:flex;gap:4px}
-#dashboard .vext-chart-periods button{padding:6px 9px;border:1px solid rgba(40,122,199,.25);border-radius:6px;background:rgba(5,23,50,.8);color:#8caed1;font-size:9px;font-weight:700}
-#dashboard .vext-chart-periods button.active{border-color:#28bfff;background:linear-gradient(135deg,#0756ad,#0b80e2);color:#effaff;box-shadow:0 0 12px rgba(0,133,255,.25)}
-#dashboard .vext-chart-legend{display:flex;align-items:center;gap:6px;justify-content:flex-end;margin:0 5px 1px;color:#a9c5e2;font-size:9px}
-#dashboard .vext-chart-legend .revenue-dot,#dashboard .vext-chart-legend .clients-dot{width:7px;height:7px;border-radius:50%;background:#22c5ff;box-shadow:0 0 7px rgba(34,197,255,.5)}
-#dashboard .vext-chart-legend .clients-dot{margin-left:10px;background:#37e875;box-shadow:0 0 7px rgba(55,232,117,.4)}
-#dashboard .vext-reference-chart{display:block;width:100%;height:177px;overflow:visible}
-#dashboard .vext-reference-chart .chart-grid path{fill:none;stroke:rgba(74,133,190,.2);stroke-width:1}
-#dashboard .vext-reference-chart .chart-axis-labels{fill:#a4bdd9;font-size:11px}
-#dashboard .vext-reference-chart .chart-revenue{fill:none;stroke:#1abfff;stroke-width:3;filter:drop-shadow(0 0 4px rgba(0,162,255,.4))}
-#dashboard .vext-reference-chart .chart-clients{fill:none;stroke:#31e875;stroke-width:3;filter:drop-shadow(0 0 4px rgba(49,232,117,.3))}
-#dashboard .vext-chart-summary{display:none}
-#dashboard .vext-reference-nexus{position:relative;padding-right:170px}
-#dashboard .vext-ref-active{padding:5px 11px;border:1px solid rgba(40,231,133,.55);border-radius:20px;background:rgba(0,155,72,.16);color:#40ee8e;font-size:10px;font-weight:700;white-space:nowrap;box-shadow:0 0 11px rgba(0,208,99,.13)}
-#dashboard .vext-ref-nexus-intro{margin:0 0 9px;color:#aac4df;font-size:11px}
-#dashboard .vext-ref-agent-list{display:grid;gap:4px}
-#dashboard .vext-ref-agent-list>button{display:flex;align-items:center;gap:10px;width:100%;min-height:51px;padding:7px 10px;border:1px solid rgba(35,117,196,.25);border-radius:11px;background:linear-gradient(100deg,rgba(8,43,88,.98),rgba(6,29,64,.96));color:#eef7ff;text-align:left;transition:border-color .18s,background .18s}
-#dashboard .vext-ref-agent-list>button:hover{border-color:rgba(40,202,255,.7);background:linear-gradient(100deg,rgba(9,62,119,.98),rgba(6,36,76,.98))}
-#dashboard .vext-ref-agent-icon{flex:0 0 37px;width:37px;height:37px;display:grid;place-items:center;border:1px solid rgba(37,155,255,.6);border-radius:10px;background:rgba(0,101,219,.18);color:#2bd5ff;font-size:22px}
-#dashboard .vext-ref-agent-icon.audit{color:#bb88ff;border-color:rgba(167,93,255,.6);background:rgba(112,35,218,.16)}
-#dashboard .vext-ref-agent-icon.growth{color:#43e5ff;border-color:rgba(36,203,255,.6);background:rgba(0,154,203,.15)}
-#dashboard .vext-ref-agent-list>button>span:nth-child(2){display:grid;gap:3px;min-width:0}
-#dashboard .vext-ref-agent-list strong{font-size:11px}
-#dashboard .vext-ref-agent-list small{font-size:9px;color:#9db9d8}
-#dashboard .vext-ref-agent-status{display:none}
-#dashboard .vext-ref-nexus-foot{display:flex;gap:9px;flex-wrap:wrap;margin:8px 0 0;color:#8eb4d9;font-size:8px}
-#dashboard .vext-ref-nexus-foot b{color:#e5f4ff}
-#dashboard .vext-ref-latest{margin-top:8px;padding-top:8px;border-top:1px solid rgba(64,132,192,.18)}
-#dashboard .vext-ref-latest>div:first-child{display:flex;justify-content:space-between;gap:8px;font-size:9px;color:#d6e8fb}
-#dashboard .vext-ref-latest>div:first-child span{color:#7fa5cc}
-#dashboard .vext-ref-latest .mission-recent-list{max-height:50px;overflow:auto;font-size:8px;color:#8fb1d4}
-#dashboard .vext-reference-nexus:after{content:"";position:absolute;right:12px;bottom:-5px;width:165px;height:220px;border-radius:90px 90px 24px 24px;background:radial-gradient(ellipse at 50% 30%,rgba(46,218,255,.24),transparent 45%),linear-gradient(145deg,#d9f7ff 0%,#7abce8 22%,#183f7a 47%,#051b3e 76%);clip-path:polygon(26% 0,73% 0,86% 18%,82% 40%,100% 68%,100% 100%,0 100%,0 68%,18% 40%,14% 18%);filter:drop-shadow(0 0 17px rgba(0,150,255,.5));opacity:.88;pointer-events:none}
-#dashboard .vext-reference-nexus:before{content:"";position:absolute;right:49px;bottom:97px;width:88px;height:75px;border:2px solid #6ce4ff;border-radius:43% 43% 38% 38%;background:linear-gradient(145deg,#f0fcff,#78aee0 52%,#123a70);box-shadow:inset -12px -9px 18px rgba(0,0,0,.55),0 0 16px rgba(0,172,255,.65);z-index:1;pointer-events:none}
-#dashboard .vext-reference-workforce,#dashboard .vext-reference-activity,#dashboard .vext-reference-quick{min-height:195px;padding:13px 15px}
-#dashboard .vext-reference-bottom{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1.2fr) minmax(0,1.22fr);gap:12px}
-#dashboard .vext-ref-workforce-badge{font-size:8px;color:#87b1d9}
-#dashboard .vext-ref-workforce-content{display:flex;align-items:center;gap:12px;min-height:118px}
-#dashboard .vext-ref-workforce-ring{position:relative;flex:0 0 105px;width:105px;height:105px;border:8px solid transparent;border-radius:50%;background:linear-gradient(#05152f,#05152f) padding-box,conic-gradient(#1cc8ff 0 32%,#247dff 32% 54%,#36e77f 54% 79%,#193d6d 79% 100%) border-box;box-shadow:0 0 16px rgba(0,146,255,.14)}
-#dashboard .vext-ref-mini-robot{position:absolute;left:29px;top:22px;width:42px;height:52px;border:2px solid #55cfff;border-radius:16px 16px 13px 13px;background:linear-gradient(145deg,#eafaff,#78a8d1 50%,#163e70);box-shadow:inset -6px -5px 9px rgba(0,0,0,.45)}
-#dashboard .vext-ref-mini-robot:before{content:"";position:absolute;left:6px;right:6px;top:17px;height:13px;border-radius:10px;background:#06152e;border:1px solid #38cfff}
-#dashboard .vext-ref-mini-robot i{position:absolute;z-index:2;top:21px;width:5px;height:4px;border-radius:50%;background:#37e6ff;box-shadow:0 0 8px #00d5ff}
-#dashboard .vext-ref-mini-robot i:first-child{left:11px}#dashboard .vext-ref-mini-robot i:nth-child(2){right:11px}
-#dashboard .vext-ref-workforce-info{min-width:0}
-#dashboard .vext-ref-workforce-info>span{font-size:8px;color:#8fb3d6}
-#dashboard .vext-ref-workforce-info>strong{display:block;margin:4px 0;font-size:12px}
-#dashboard .vext-ref-workforce-info p{margin:4px 0 9px;font-size:9px;line-height:1.45;color:#8faed0}
-#dashboard .vext-ref-workforce-info button{padding:7px 9px;font-size:8px;white-space:nowrap}
-#dashboard .vext-ref-workforce-footer{display:flex;gap:6px;flex-wrap:wrap;padding-top:8px;border-top:1px solid rgba(62,126,184,.17)}
-#dashboard .vext-ref-workforce-footer span{font-size:8px;color:#76eaa5}
-#dashboard .vext-reference-activity .vext-ref-view-all{padding:5px 7px;border:0;background:transparent;color:#35cfff;font-size:10px;white-space:nowrap}
-#dashboard .command-activity-table{max-height:140px;overflow:auto}
-#dashboard .command-activity-row{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid rgba(66,130,190,.15)}
-#dashboard .command-activity-message{flex:1;min-width:0;font-size:10px;color:#e2efff}
-#dashboard .command-activity-time{font-size:8px;color:#8baed3;white-space:nowrap}
-#dashboard .command-activity-empty{padding:18px 0;color:#8baed3;font-size:10px}
-#dashboard .vext-ref-quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-#dashboard .vext-ref-quick-grid button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;min-width:0;min-height:61px;padding:7px 4px;border:1px solid rgba(39,147,231,.52);border-radius:10px;background:linear-gradient(145deg,#0b2a50,#071a38);color:#e6f6ff;font-size:8px;font-weight:700;box-shadow:inset 0 1px rgba(255,255,255,.04);transition:transform .16s,border-color .16s,background .16s}
-#dashboard .vext-ref-quick-grid button:hover{transform:translateY(-2px);border-color:#34d3ff;background:linear-gradient(145deg,#104071,#0a2850)}
-#dashboard .vext-ref-quick-grid button>span{font-size:19px;color:#37d6ff}
-@media(min-width:1450px){main:has(#dashboard.active){padding-left:14px;padding-right:14px}#dashboard .vext-reference-hero{min-height:222px}#dashboard .vext-reference-middle{grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr)}#dashboard .vext-reference-bottom{grid-template-columns:minmax(0,1.02fr) minmax(0,1.2fr) minmax(0,1.22fr)}}
-@media(max-width:1250px){main:has(#dashboard.active){padding-left:12px;padding-right:12px}#dashboard .vext-reference-nexus{padding-right:145px}#dashboard .vext-reference-nexus:after{right:4px;width:140px}#dashboard .vext-reference-nexus:before{right:35px}#dashboard .vext-reference-bottom{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}#dashboard .vext-reference-quick{grid-column:1/-1}#dashboard .vext-ref-quick-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media(max-width:950px){.sidebar{flex-basis:190px;width:190px}main:has(#dashboard.active) .topbar:after{display:none}main:has(#dashboard.active) .topbar>div:first-of-type{flex-basis:160px}#dashboard .vext-reference-hero{grid-template-columns:minmax(0,1fr) 170px;min-height:195px}#dashboard .vext-reference-earth{left:65%;width:300px;height:300px}#dashboard .vext-reference-hero-message{display:none}#dashboard .vext-reference-middle{grid-template-columns:1fr}#dashboard .vext-reference-bottom{grid-template-columns:1fr}#dashboard .vext-reference-quick{grid-column:auto}#dashboard .vext-ref-quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){.sidebar{position:fixed;left:0;top:0;bottom:0;z-index:80;height:100vh;transform:translateX(-105%);transition:transform .22s ease;width:250px;flex-basis:250px;box-shadow:10px 0 35px rgba(0,0,0,.45)}.sidebar.open{transform:translateX(0)}main:has(#dashboard.active){padding:0 10px 12px}main:has(#dashboard.active) .topbar{height:60px;min-height:60px;margin:0 -10px;padding:0 10px}main:has(#dashboard.active) .mobile-nav-toggle{display:flex;flex-direction:column;justify-content:center;gap:4px;width:34px;height:34px;padding:6px;border:1px solid rgba(58,159,228,.3);border-radius:7px;background:#071831}main:has(#dashboard.active) .mobile-nav-toggle span{display:block;width:100%;height:2px;background:#7edfff}main:has(#dashboard.active) .topbar>div:first-of-type{flex:1}main:has(#dashboard.active) #workspaceSubtitle:before{font-size:12px}main:has(#dashboard.active) .top-actions{gap:3px}main:has(#dashboard.active) .profile{padding:5px 7px;font-size:9px}main:has(#dashboard.active) .notification-bell{width:34px;height:34px;font-size:20px}#dashboard .vext-reference-hero{grid-template-columns:minmax(0,1fr) 95px;min-height:160px;padding:16px 15px}#dashboard .vext-reference-hero-copy h2{font-size:34px;letter-spacing:-1.2px}#dashboard .vext-reference-subtitle{font-size:12px}#dashboard .vext-reference-hero-copy p{font-size:10px}#dashboard .vext-hero-cta{padding:8px 9px;font-size:8px;gap:5px}#dashboard .vext-reference-earth{left:77%;width:190px;height:190px;opacity:.75}#dashboard .vext-earth-sphere{width:110px;height:110px}#dashboard .vext-earth-atmosphere{width:150px;height:150px}#dashboard .vext-earth-orbit{width:160px;height:54px}#dashboard .vext-earth-orbit.orbit-b{width:175px;height:48px}#dashboard .vext-earth-orbit.orbit-c{width:150px;height:68px}#dashboard .vext-reference-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#dashboard .vext-reference-stat{min-height:74px;padding:9px}#dashboard .vext-ref-stat-icon{flex-basis:38px;width:38px;height:38px;font-size:20px}#dashboard .vext-ref-stat-copy strong{font-size:21px}#dashboard .vext-reference-performance,#dashboard .vext-reference-nexus{padding:12px}#dashboard .vext-reference-nexus{padding-right:12px}#dashboard .vext-reference-nexus:before,#dashboard .vext-reference-nexus:after{display:none}#dashboard .vext-reference-bottom{grid-template-columns:1fr}#dashboard .vext-ref-quick-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:430px){main:has(#dashboard.active) #workspaceSubtitle:before{content:"VEXT Global Edition";font-size:10px}main:has(#dashboard.active) .profile{display:none}#dashboard .vext-reference-hero{grid-template-columns:minmax(0,1fr) 75px}#dashboard .vext-reference-hero-copy h2{font-size:29px}#dashboard .vext-reference-hero-copy p{max-width:210px}#dashboard .vext-reference-hero-message{display:none}#dashboard .vext-reference-earth{left:83%;width:150px;height:150px}#dashboard .vext-earth-sphere{width:86px;height:86px}#dashboard .vext-reference-chart{height:150px}#dashboard .vext-ref-workforce-content{gap:8px}#dashboard .vext-ref-workforce-ring{flex-basis:80px;width:80px;height:80px;border-width:6px}#dashboard .vext-ref-mini-robot{transform:scale(.78);transform-origin:top left;left:22px;top:17px}}
-@media(prefers-reduced-motion:reduce){#dashboard .vext-ref-quick-grid button,#dashboard .vext-ref-agent-list>button{transition:none}#dashboard .vext-ref-quick-grid button:hover{transform:none}}
+/* VEXT AI — screenshot-led dashboard artwork and functional hotspots */
+.app:has(#dashboard.active){display:flex;min-height:100vh;background:#02091a}
+.app:has(#dashboard.active)>.sidebar{display:none!important}
+.app:has(#dashboard.active)>main{display:block;flex:1 1 100%;width:100%;max-width:none;min-width:0;margin:0;padding:0!important;overflow-x:auto;background:#02091a}
+.app:has(#dashboard.active)>main>.topbar{display:none!important}
+#dashboard.active{display:block;width:100%;max-width:none;margin:0;padding:0!important;background:#02091a}
+#dashboard .vext-dashboard-artboard{position:relative;width:100%;min-width:1024px;max-width:1672px;margin:0 auto;line-height:0;overflow:hidden;background:#02091a}
+#dashboard .vext-dashboard-artwork{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain;user-select:none;-webkit-user-drag:none}
+#dashboard .vext-dashboard-hotspots{position:absolute;inset:0;z-index:5;pointer-events:none}
+#dashboard .vext-dashboard-hit{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);display:block;margin:0;padding:0;border:1px solid transparent;border-radius:7px;background:transparent;opacity:1;cursor:pointer;pointer-events:auto;line-height:normal}
+#dashboard .vext-dashboard-hit:hover{border-color:rgba(75,214,255,.45);background:rgba(28,156,255,.08);box-shadow:0 0 14px rgba(0,153,255,.15)}
+#dashboard .vext-dashboard-hit:focus-visible{outline:2px solid #52ddff;outline-offset:1px;background:rgba(20,145,255,.12)}
+#dashboard .vext-dashboard-live-data{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap}
+@media(max-width:760px){.app:has(#dashboard.active)>main{padding-bottom:0!important}#dashboard .vext-dashboard-artboard{min-width:1024px;margin:0;}}
+@media(prefers-reduced-motion:reduce){#dashboard .vext-dashboard-hit{transition:none}}
