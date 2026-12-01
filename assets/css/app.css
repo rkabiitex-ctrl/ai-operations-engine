@@ -809,3 +809,47 @@ button:focus-visible,.nav:focus-visible{outline:2px solid #67d5f0;outline-offset
 @media(prefers-reduced-motion:reduce){
  .sidebar,.mobile-nav-toggle span{transition:none!important}
 }
+
+/* VEXT AI dashboard refinement — clearer hierarchy, premium surfaces and responsive rhythm */
+#dashboard{--dash-line:rgba(103,177,220,.19);--dash-muted:#8fa9c2}
+#dashboard .command-hero{position:relative;isolation:isolate;overflow:hidden;min-height:208px;padding:31px 34px;margin-bottom:17px;border:1px solid rgba(76,176,224,.3);background:radial-gradient(ellipse at 82% 48%,rgba(24,145,207,.2),transparent 34%),radial-gradient(ellipse at 8% 0%,rgba(44,117,173,.16),transparent 46%),linear-gradient(112deg,#10243b 0%,#0b1b30 58%,#0a1729 100%);box-shadow:0 18px 46px rgba(0,0,0,.18),inset 0 1px rgba(255,255,255,.035)}
+#dashboard .command-hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(116,190,226,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(116,190,226,.11) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(90deg,black,transparent 82%)}
+#dashboard .command-hero-copy{max-width:660px}
+#dashboard .command-hero h2{font-size:clamp(29px,3vw,40px);letter-spacing:-1.35px}
+#dashboard .command-hero p{max-width:550px;font-size:13px;color:#b1c5d9}
+#dashboard .command-hero-status{margin-top:18px}
+#dashboard .command-globe{margin-right:14px;filter:drop-shadow(0 0 20px rgba(37,174,230,.12))}
+#dashboard .command-section-heading{margin:21px 2px 12px;align-items:center}
+#dashboard .command-section-heading h2{font-size:19px;letter-spacing:-.35px}
+#dashboard .dashboard-live-dot{font-size:9px;letter-spacing:1.1px}
+#dashboard .command-stats{gap:12px;margin-bottom:19px}
+#dashboard .command-stat-card{overflow:hidden;padding:17px 18px 16px;border:1px solid var(--dash-line);border-radius:14px;background:linear-gradient(145deg,rgba(17,37,59,.98),rgba(10,24,41,.98));box-shadow:0 9px 24px rgba(0,0,0,.12),inset 0 1px rgba(255,255,255,.035);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+#dashboard .command-stat-card:before{content:"";position:absolute;top:0;left:17px;right:17px;height:2px;border-radius:0 0 3px 3px;background:linear-gradient(90deg,rgba(73,198,242,.8),rgba(73,198,242,0))}
+#dashboard .command-stat-card:hover{transform:translateY(-3px);border-color:rgba(91,194,235,.4);box-shadow:0 14px 30px rgba(0,0,0,.2)}
+#dashboard .command-stat-icon{width:34px;height:34px;margin-bottom:13px;font-size:15px}
+#dashboard .command-stat-card .stat-title{font-size:9px;letter-spacing:1.15px}
+#dashboard .command-stat-card .stat-number{font-size:clamp(24px,2vw,30px);letter-spacing:-.7px;font-variant-numeric:tabular-nums}
+#dashboard .command-stat-card .stat-foot{font-size:10px;line-height:1.4}
+#dashboard .command-mission{margin-top:4px;padding:22px 23px;border-radius:16px}
+#dashboard .mission-control-head h2{font-size:16px;letter-spacing:1.15px}
+#dashboard .mission-control-head p{max-width:520px}
+#dashboard .mission-control-metrics{gap:11px}
+#dashboard .mission-metric{min-height:126px;padding:14px 15px;border-radius:13px;transition:border-color .2s ease,transform .2s ease}
+#dashboard .mission-metric:hover{transform:translateY(-2px);border-color:rgba(93,187,230,.38)}
+#dashboard .mission-metric strong{font-size:27px;font-variant-numeric:tabular-nums}
+#dashboard .mission-metric-name{font-size:11px}
+#dashboard .mission-metric small{font-size:10px}
+#dashboard .mission-control-lower{gap:13px}
+#dashboard .mission-control-recent,#dashboard .mission-quick-actions{border-radius:12px;padding:15px}
+#dashboard .mission-quick-actions button{border-radius:9px;transition:background .18s ease,transform .18s ease}
+#dashboard .mission-quick-actions button:hover{background:rgba(42,139,190,.13);transform:translateX(2px)}
+#dashboard .command-lower-grid{gap:14px;margin-top:17px}
+#dashboard .command-activity-card,#dashboard .command-quick-card{border-radius:15px;box-shadow:0 10px 28px rgba(0,0,0,.12)}
+#dashboard .command-activity-row{padding:14px 3px}
+#dashboard .command-activity-message{font-size:12px;line-height:1.5}
+#dashboard .dashboard-client-row{padding:11px 0}
+#dashboard .dashboard-client-avatar{flex:0 0 34px;width:34px;height:34px}
+#dashboard .snapshot-metrics>div{padding:12px;border-radius:10px;background:rgba(5,17,31,.42);border:1px solid rgba(110,165,201,.12)}
+#dashboard .snapshot-metrics strong{font-variant-numeric:tabular-nums}
+@media(max-width:700px){#dashboard .command-hero{min-height:0;padding:23px 21px;margin-bottom:13px}#dashboard .command-hero h2{font-size:clamp(25px,7vw,32px)}#dashboard .command-section-heading{margin:17px 1px 10px}#dashboard .command-stats{gap:9px;margin-bottom:14px}#dashboard .command-stat-card{padding:14px 13px}#dashboard .command-stat-card:before{left:13px;right:13px}#dashboard .command-mission{padding:15px}#dashboard .mission-metric{min-height:112px}#dashboard .command-lower-grid{margin-top:13px}}
+@media(prefers-reduced-motion:reduce){#dashboard .command-stat-card,#dashboard .mission-metric,#dashboard .mission-quick-actions button{transition:none}#dashboard .command-stat-card:hover,#dashboard .mission-metric:hover,#dashboard .mission-quick-actions button:hover{transform:none}}
