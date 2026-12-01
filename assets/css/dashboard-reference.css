@@ -13,3 +13,6 @@
 #dashboard .vext-dashboard-live-data{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap}
 @media(max-width:760px){.app:has(#dashboard.active)>main{padding-bottom:0!important}#dashboard .vext-dashboard-artboard{min-width:1024px;margin:0;}}
 @media(prefers-reduced-motion:reduce){#dashboard .vext-dashboard-hit{transition:none}}
+
+/* CEO portrait overlay — replaces the baked-in sample avatar */
+#dashboard .vext-dashboard-ceo-photo{position:absolute;z-index:4;left:82.9%;top:1.1%;width:3.15%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 38%;border-radius:50%;border:1.5px solid rgba(207,236,255,.9);box-shadow:0 0 0 2px rgba(5,24,48,.9),0 0 13px rgba(36,171,255,.36);pointer-events:none;user-select:none}
