@@ -962,3 +962,39 @@ button:focus-visible,.nav:focus-visible{outline:2px solid #67d5f0;outline-offset
 @media(max-width:760px){#dashboard .vext-executive-hero{grid-template-columns:minmax(0,1fr) 130px;min-height:0;padding:20px;gap:5px}#dashboard .vext-hero-message{display:none}#dashboard .command-globe{width:125px;height:125px}#dashboard .command-hero h2{font-size:27px}#dashboard .vext-dashboard-bottom-grid{grid-template-columns:1fr}#dashboard .vext-quick-actions-card{grid-column:auto}#dashboard .vext-nexus-card .mission-control-lower{grid-template-columns:1fr}}
 @media(max-width:480px){#dashboard .vext-executive-hero{grid-template-columns:minmax(0,1fr) 90px;padding:16px}#dashboard .command-globe{width:88px;height:88px}#dashboard .vext-hero-cta{font-size:8px;padding:9px 10px}#dashboard .command-hero-status{display:none}#dashboard .vext-executive-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#dashboard .vext-executive-stats .command-stat-card{padding:11px 8px 10px 49px;min-height:83px}#dashboard .vext-stat-top .command-stat-icon{left:8px;top:15px;width:32px;height:32px;font-size:17px}#dashboard .vext-executive-stats .stat-number{font-size:20px}#dashboard .vext-stat-top .stat-title{font-size:8px}#dashboard .snapshot-metrics{grid-template-columns:1fr 1fr}#dashboard .snapshot-metrics>div{padding:11px}#dashboard .snapshot-metrics strong{font-size:18px}#dashboard .vext-workforce-visual{align-items:flex-start}#dashboard .vext-robot-orbit{flex-basis:75px;width:75px;height:75px}#dashboard .vext-robot-head{transform:scale(.8)}}
 @media(prefers-reduced-motion:reduce){#dashboard .vext-quick-action-grid button{transition:none}#dashboard .vext-quick-action-grid button:hover{transform:none}}
+
+
+/* VEXT LIFE — permanent premium sidebar destination */
+.sidebar-product-divider{
+ height:1px;margin:20px 8px 15px;
+ background:linear-gradient(90deg,transparent,rgba(85,178,226,.3),transparent);
+}
+.sidebar .nav.nav-life-entry{
+ position:relative;display:flex;align-items:center;gap:11px;
+ min-height:58px;margin:5px 0 4px;padding:9px 11px;
+ border:1px solid rgba(62,190,244,.28);
+ border-radius:11px;
+ background:linear-gradient(110deg,rgba(9,58,91,.52),rgba(7,27,49,.88));
+ color:#eaf8ff;overflow:hidden;
+ box-shadow:inset 0 1px rgba(220,247,255,.045),0 8px 22px rgba(0,0,0,.12);
+}
+.sidebar .nav.nav-life-entry:before{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(105deg,rgba(50,184,241,.09),transparent 58%);
+}
+.sidebar .nav.nav-life-entry:hover,.sidebar .nav.nav-life-entry.active{
+ border-color:rgba(75,211,255,.72);
+ background:linear-gradient(110deg,rgba(11,91,137,.72),rgba(7,34,59,.96));
+ box-shadow:0 0 22px rgba(0,153,225,.14),inset 0 1px rgba(220,247,255,.08);
+}
+.nav-life-icon{
+ position:relative;display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;
+ border:1px solid rgba(91,213,255,.4);border-radius:10px;
+ background:radial-gradient(circle at 35% 25%,rgba(113,226,255,.28),rgba(12,80,122,.25) 65%,rgba(3,20,39,.65));
+ color:#83e4ff;font-size:18px;text-shadow:0 0 12px rgba(66,205,255,.8);
+}
+.nav-life-copy{position:relative;display:flex;flex:1;min-width:0;flex-direction:column;gap:3px;text-align:left}
+.nav-life-copy strong{font-size:12px;font-weight:900;letter-spacing:1.1px;color:#f0fbff}
+.nav-life-copy small{font-size:8px;font-weight:800;letter-spacing:1.05px;color:#83b8d5}
+.nav-life-arrow{position:relative;color:#70dfff;font-size:16px;transition:transform .2s}
+.nav-life-entry:hover .nav-life-arrow,.nav-life-entry.active .nav-life-arrow{transform:translate(2px,-2px)}
