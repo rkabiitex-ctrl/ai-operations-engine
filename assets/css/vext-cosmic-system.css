@@ -607,3 +607,27 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
  #vextSidebar .sidebar-bottom{display:block;margin:auto 12px 0}
 }
 @media(prefers-reduced-motion:reduce){#vextSidebar *{transition:none!important}}
+
+
+/* SIDEBAR REFERENCE MATCH — structure, proportions and electric-blue treatment */
+#vextSidebar{width:286px;min-width:286px;flex-basis:286px;padding:18px 0 14px;background:radial-gradient(ellipse at 50% 0%,rgba(0,111,255,.16),transparent 42%),linear-gradient(180deg,#020b25 0%,#020d29 56%,#01091d 100%);border-right:2px solid #087dff;box-shadow:7px 0 30px rgba(0,100,255,.16);}
+#vextSidebar .brand{margin:0 22px;font-size:30px;letter-spacing:-1px;}
+#vextSidebar .brand:before{content:"";width:48px;height:46px;flex-basis:48px;margin-right:13px;background:linear-gradient(135deg,#25e6ff 0%,#0783ff 55%,#0751c8 100%);clip-path:polygon(0 0,100% 0,62% 100%,0 100%);filter:drop-shadow(0 0 12px rgba(0,158,255,.75));}
+#vextSidebar .tagline{margin:1px 0 20px 83px;font-size:10px;letter-spacing:.15px;color:#e7f4ff;}
+#vextSidebar .workspace-switcher.vext-workspace-picker{order:1;position:relative;display:flex;align-items:center;gap:12px;height:58px;min-height:58px;margin:0 22px 17px;padding:0 16px;border:1px solid #078cff;border-radius:15px;background:linear-gradient(110deg,rgba(3,27,69,.98),rgba(2,13,39,.98));box-shadow:0 0 15px rgba(0,136,255,.18),inset 0 0 12px rgba(0,100,255,.08);}
+#vextSidebar .workspace-picker-icon{color:#08cfff;font-size:25px;line-height:1;}
+#vextSidebar .workspace-switcher select.workspace-switch{appearance:none;flex:1;width:100%;height:100%;min-height:0;padding:0 20px 0 0;border:0;background:transparent;color:#f2f8ff;font-size:14px;font-weight:600;letter-spacing:0;text-align:left;outline:none;cursor:pointer;}
+#vextSidebar .workspace-switcher select option{background:#061735;color:#fff;}
+#vextSidebar .workspace-picker-chevron{position:absolute;right:16px;top:13px;color:#eaf6ff;font-size:25px;pointer-events:none;}
+#vextSidebar .nav-label{margin:16px 20px 8px;font-size:10px;letter-spacing:2.2px;}
+#vextSidebar .nav{width:calc(100% - 32px);min-height:48px;margin:2px 16px;padding:10px 17px;gap:15px;border-radius:11px;font-size:14px;font-weight:560;}
+#vextSidebar .nav.active{border:1px solid #10caff;border-left:5px solid #20e3ff;border-radius:11px;background:linear-gradient(100deg,#0756d6 0%,#087dff 78%,#04aaff 100%);box-shadow:0 0 19px rgba(0,146,255,.48),inset 0 1px rgba(255,255,255,.18);}
+#vextSidebar .nav.nav-life-entry{width:calc(100% - 32px);min-height:105px;margin:12px 16px 9px;padding:14px 15px;border:1px solid #05c7ff;border-radius:17px;background:radial-gradient(ellipse at 20% 100%,rgba(0,163,255,.28),transparent 55%),linear-gradient(120deg,#031e4d,#020d2b);box-shadow:0 0 19px rgba(0,154,255,.24),inset 0 1px rgba(255,255,255,.1);}
+#vextSidebar .nav-life-icon{flex-basis:44px;width:44px;height:44px;color:#ffd83d;font-size:34px;}
+#vextSidebar .nav-life-copy strong{font-size:19px;letter-spacing:.3px;}
+#vextSidebar .nav-life-copy small{font-size:10px;}
+#vextSidebar .nav-life-arrow{width:35px;height:35px;font-size:20px;}
+#vextSidebar .sidebar-product-divider{display:none;}
+#vextSidebar .sidebar-bottom{order:5;margin:0 14px;padding:12px 8px 0;border-top:1px solid rgba(0,146,255,.55);}
+#vextSidebar [data-workspace-nav="shared"],#vextSidebar [data-page="sales-intelligence"],#vextSidebar [data-page="customer-support"],#vextSidebar [data-page="marketing"],#vextSidebar [data-page="automation"],#vextSidebar [data-page="intelligence"]{display:none!important;}
+@media(max-width:900px){#vextSidebar{width:min(330px,88vw);min-width:0;flex-basis:auto;padding-top:20px;}#vextSidebar .workspace-switcher.vext-workspace-picker{margin-left:18px;margin-right:18px;}#vextSidebar .nav{width:calc(100% - 28px);margin-left:14px;margin-right:14px;}#vextSidebar .nav.nav-life-entry{width:calc(100% - 28px);margin-left:14px;margin-right:14px;}}
