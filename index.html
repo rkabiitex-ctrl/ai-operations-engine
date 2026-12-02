@@ -67,9 +67,13 @@
 <aside class="sidebar" id="vextSidebar">
  <div class="brand">VEXT<span> AI</span></div>
  <div class="tagline">GLOBAL BUSINESS ENGINE</div>
- <div class="workspace-switcher" role="group" aria-label="Choose your VEXT workspace">
-  <button class="workspace-switch active" type="button" data-workspace-switch="business" aria-pressed="true">VEXT BUSINESS</button>
-  <button class="workspace-switch" type="button" data-workspace-switch="life" aria-pressed="false">VEXT LIFE</button>
+ <div class="workspace-switcher vext-workspace-picker">
+  <span class="workspace-picker-icon" aria-hidden="true">▣</span>
+  <select class="workspace-switch" data-workspace-switch aria-label="Choose workspace">
+   <option value="business" selected>Business Workspace</option>
+   <option value="life">VEXT LIFE</option>
+  </select>
+  <span class="workspace-picker-chevron" aria-hidden="true">⌄</span>
  </div>
  <button class="nav nav-life-entry" data-page="life" data-workspace-nav="shared" aria-label="Open VEXT LIFE personal workspace"><span class="nav-life-icon" aria-hidden="true">✦</span><span class="nav-life-copy"><strong>VEXT LIFE</strong><small>PERSONAL AI WORKSPACE</small></span><span class="nav-life-arrow" aria-hidden="true">↗</span></button>
  <div class="nav-label" data-workspace-nav="shared">Shared Intelligence</div>
