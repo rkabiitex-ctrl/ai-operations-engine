@@ -461,3 +461,149 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
  #vextSidebar .brand:before{width:34px;height:42px;flex-basis:34px;font-size:42px}
  #vextSidebar .nav-label{display:flex}
 }
+
+
+/* VEXT SIDEBAR — approved futuristic command-centre design */
+#vextSidebar{
+  box-sizing:border-box;display:flex;flex-direction:column;gap:0;
+  width:250px;min-width:250px;flex:0 0 250px;
+  height:100vh;min-height:100vh;position:sticky;top:0;
+  padding:22px 0 15px;overflow-x:hidden;overflow-y:auto;
+  color:#eaf5ff;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(0,105,255,.13),transparent 38%),
+    linear-gradient(180deg,#020d27 0%,#031432 52%,#020b20 100%);
+  border-right:1px solid rgba(0,151,255,.72);
+  box-shadow:8px 0 34px rgba(0,86,255,.13),inset -1px 0 rgba(33,190,255,.12);
+  scrollbar-width:thin;scrollbar-color:rgba(25,151,255,.45) transparent;
+}
+#vextSidebar:after{
+  content:"";position:absolute;top:0;right:0;width:2px;height:100%;
+  background:linear-gradient(180deg,#18cfff,#087bff 48%,rgba(0,105,255,.05));
+  box-shadow:0 0 15px rgba(0,170,255,.55);pointer-events:none;
+}
+#vextSidebar .brand{
+  order:0;display:flex;align-items:center;gap:0;
+  margin:0 17px;font-size:27px;line-height:1.05;
+  font-weight:950;letter-spacing:-1.2px;color:#f7fbff;
+  text-shadow:0 0 18px rgba(0,155,255,.17);
+}
+#vextSidebar .brand:before{
+  content:"V";display:inline-flex;align-items:center;justify-content:center;
+  width:37px;height:43px;flex:0 0 37px;margin:0 10px 0 0;
+  color:#13caff;font-size:43px;font-weight:950;font-style:italic;
+  line-height:1;text-shadow:0 0 18px rgba(0,179,255,.7);
+}
+#vextSidebar .brand span{color:#12cfff}
+#vextSidebar .tagline{
+  order:0;margin:3px 12px 17px 64px;
+  color:#d8eaff;font-size:8px;font-weight:850;
+  letter-spacing:.45px;white-space:nowrap;
+}
+#vextSidebar .workspace-switcher{
+  order:0;display:flex;align-items:center;gap:5px;
+  margin:0 13px 12px;padding:5px;
+  min-height:48px;border:1px solid #087fe8;border-radius:13px;
+  background:linear-gradient(120deg,rgba(4,30,70,.96),rgba(2,14,39,.98));
+  box-shadow:0 0 15px rgba(0,119,255,.12),inset 0 1px rgba(255,255,255,.05);
+}
+#vextSidebar .workspace-switch{
+  flex:1;min-width:0;min-height:34px;padding:7px 5px;
+  border:1px solid transparent;border-radius:8px;
+  background:transparent;color:#9ebbdc;
+  font-size:9px;font-weight:850;letter-spacing:.25px;
+}
+#vextSidebar .workspace-switch.active{
+  color:#f5fcff;border-color:rgba(0,180,255,.4);
+  background:linear-gradient(105deg,#0757c7,#087dff);
+  box-shadow:0 0 14px rgba(0,135,255,.25);
+}
+#vextSidebar .nav-label{
+  order:2;display:flex;align-items:center;gap:9px;
+  margin:13px 16px 6px;padding:0;
+  color:#20cfff;font-size:9px;font-weight:850;
+  letter-spacing:2.1px;text-transform:uppercase;white-space:nowrap;
+}
+#vextSidebar .nav-label:before,#vextSidebar .nav-label:after{
+  content:"";display:block;height:1px;flex:1;
+  background:linear-gradient(90deg,rgba(0,185,255,.72),rgba(0,185,255,.08));
+}
+#vextSidebar .nav-label:before{background:linear-gradient(90deg,transparent,rgba(0,185,255,.62))}
+#vextSidebar .nav{
+  order:2;position:relative;display:flex;align-items:center;gap:12px;
+  width:calc(100% - 24px);min-height:39px;margin:1px 12px;padding:8px 12px;
+  border:1px solid transparent;border-radius:9px;
+  background:transparent;color:#dcecff;text-align:left;
+  font-size:12px;font-weight:600;letter-spacing:.05px;
+  box-shadow:none;transform:none;transition:background .18s,border-color .18s,box-shadow .18s;
+}
+#vextSidebar .nav:hover{
+  color:#fff;border-color:rgba(0,172,255,.25);
+  background:linear-gradient(90deg,rgba(0,114,255,.18),rgba(0,60,130,.04));
+  box-shadow:inset 0 0 12px rgba(0,121,255,.08);transform:none;
+}
+#vextSidebar .nav.active{
+  color:#fff;border:1px solid #13caff;border-left:4px solid #28e4ff;
+  border-radius:10px;
+  background:linear-gradient(100deg,#0753c8 0%,#087dff 72%,#04a8ff 100%);
+  box-shadow:0 0 17px rgba(0,132,255,.42),inset 0 1px rgba(255,255,255,.2);
+  text-shadow:0 0 10px rgba(255,255,255,.18);
+}
+#vextSidebar .nav.nav-life-entry{
+  order:4;display:flex;align-items:center;gap:10px;
+  width:calc(100% - 24px);min-height:78px;margin:12px 12px 8px;padding:11px 12px;
+  border:1px solid #05bfff;border-radius:16px;
+  background:
+    radial-gradient(ellipse at 18% 100%,rgba(0,162,255,.26),transparent 48%),
+    linear-gradient(120deg,rgba(3,34,79,.98),rgba(1,14,39,.98));
+  box-shadow:0 0 18px rgba(0,150,255,.2),inset 0 1px rgba(255,255,255,.09);
+  overflow:hidden;
+}
+#vextSidebar .nav.nav-life-entry:before{
+  content:"";position:absolute;inset:auto 0 0;height:25px;pointer-events:none;
+  background:linear-gradient(180deg,transparent,rgba(0,133,255,.2));
+}
+#vextSidebar .nav.nav-life-entry:after{
+  content:"";position:absolute;left:12px;right:12px;bottom:7px;height:1px;
+  background:linear-gradient(90deg,transparent,#18cfff,transparent);
+  box-shadow:0 0 8px #00aaff;
+}
+#vextSidebar .nav.nav-life-entry:hover,#vextSidebar .nav.nav-life-entry.active{
+  border-color:#35e0ff;background:linear-gradient(120deg,#073c82,#031936);
+  box-shadow:0 0 23px rgba(0,173,255,.35),inset 0 1px rgba(255,255,255,.12);
+}
+#vextSidebar .nav-life-icon{
+  display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;
+  border:0;border-radius:0;background:none;box-shadow:none;
+  color:#ffd84d;font-size:27px;text-shadow:0 0 13px rgba(255,206,40,.7);
+}
+#vextSidebar .nav-life-copy{position:relative;display:flex;flex:1;min-width:0;flex-direction:column;gap:3px;text-align:left}
+#vextSidebar .nav-life-copy strong{color:#f4fbff;font-size:15px;font-weight:950;letter-spacing:.3px}
+#vextSidebar .nav-life-copy small{display:block;color:#c7e7ff;font-size:8px;font-weight:650;letter-spacing:.2px}
+#vextSidebar .nav-life-arrow{position:relative;display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#05cfff;color:#00162f;font-size:17px;font-weight:900}
+#vextSidebar .sidebar-product-divider{
+  order:3;flex:0 0 1px;height:1px;margin:10px 17px 2px;
+  background:linear-gradient(90deg,transparent,#11cfff,transparent);
+}
+#vextSidebar .sidebar-bottom{
+  order:5;margin:auto 12px 0;padding:12px 9px 0;
+  border:0;border-top:1px solid rgba(0,148,255,.42);
+  border-radius:0;background:transparent;box-shadow:none;
+  color:#a8c7e7;text-align:left;font-size:10px;
+}
+#vextSidebar .sidebar-bottom .pill{
+  display:inline-flex;align-items:center;gap:6px;
+  color:#dfffea;background:rgba(0,190,102,.1);
+  border:0;padding:3px 0;font-size:10px;letter-spacing:.2px;
+}
+#vextSidebar .sidebar-bottom p{margin:5px 0 0;color:#8daaca;font-size:9px}
+@media(max-width:900px){
+ #vextSidebar{position:fixed;z-index:100;left:0;top:0;bottom:0;width:min(310px,86vw);min-width:0;height:100vh;height:100dvh;flex:0 0 auto;padding:22px 0 calc(20px + env(safe-area-inset-bottom));transform:translateX(-105%);visibility:hidden}
+ .mobile-nav-open #vextSidebar{transform:translateX(0);visibility:visible}
+ #vextSidebar .brand{margin:0 17px;font-size:27px}
+ #vextSidebar .tagline{margin:3px 12px 17px 64px}
+ #vextSidebar .nav{display:flex;width:calc(100% - 24px);min-height:39px;margin:1px 12px;padding:8px 12px}
+ #vextSidebar .nav-label{display:flex}
+ #vextSidebar .sidebar-bottom{display:block;margin:auto 12px 0}
+}
+@media(prefers-reduced-motion:reduce){#vextSidebar *{transition:none!important}}
