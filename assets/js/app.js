@@ -218,11 +218,11 @@ let activeVextWorkspace="business";
 function applyVextWorkspace(mode){
  activeVextWorkspace=mode==="life"?"life":"business";
  document.querySelectorAll("[data-workspace-nav]").forEach(item=>{const scope=item.dataset.workspaceNav;item.hidden=scope!=="shared"&&scope!==activeVextWorkspace;});
- document.querySelectorAll("[data-workspace-switch]").forEach(button=>{const selected=button.dataset.workspaceSwitch===activeVextWorkspace;button.classList.toggle("active",selected);button.setAttribute("aria-pressed",selected?"true":"false");});
+ document.querySelectorAll("[data-workspace-switch]").forEach(control=>{if(control.tagName==="SELECT"){control.value=activeVextWorkspace;return;}const selected=control.dataset.workspaceSwitch===activeVextWorkspace;control.classList.toggle("active",selected);control.setAttribute("aria-pressed",selected?"true":"false");});
  const subtitle=$("workspaceSubtitle");if(subtitle)subtitle.textContent=activeVextWorkspace==="life"?"Your personal AI space. One place to think, learn and grow.":"Your business. One intelligent workspace.";
 }
 function switchVextWorkspace(mode){applyVextWorkspace(mode);navigate(mode==="life"?"life":"dashboard");}
-document.querySelectorAll("[data-workspace-switch]").forEach(button=>button.addEventListener("click",()=>switchVextWorkspace(button.dataset.workspaceSwitch)));
+document.querySelectorAll("[data-workspace-switch]").forEach(control=>{if(control.tagName==="SELECT")control.addEventListener("change",()=>switchVextWorkspace(control.value));else control.addEventListener("click",()=>switchVextWorkspace(control.dataset.workspaceSwitch));});
 function navigate(page){
  if(page==="life")applyVextWorkspace("life");else if(page!=="nexus"&&page!=="notifications")applyVextWorkspace("business");
  if(page==="analytics"&&typeof renderAnalystHistory==="function"){renderAnalystHistory();renderManagementActions();}
