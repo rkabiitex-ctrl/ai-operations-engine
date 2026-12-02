@@ -631,3 +631,6 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
 #vextSidebar .sidebar-bottom{order:5;margin:0 14px;padding:12px 8px 0;border-top:1px solid rgba(0,146,255,.55);}
 #vextSidebar [data-workspace-nav="shared"],#vextSidebar [data-page="sales-intelligence"],#vextSidebar [data-page="customer-support"],#vextSidebar [data-page="marketing"],#vextSidebar [data-page="automation"],#vextSidebar [data-page="intelligence"]{display:none!important;}
 @media(max-width:900px){#vextSidebar{width:min(330px,88vw);min-width:0;flex-basis:auto;padding-top:20px;}#vextSidebar .workspace-switcher.vext-workspace-picker{margin-left:18px;margin-right:18px;}#vextSidebar .nav{width:calc(100% - 28px);margin-left:14px;margin-right:14px;}#vextSidebar .nav.nav-life-entry{width:calc(100% - 28px);margin-left:14px;margin-right:14px;}}
+
+/* Keep the premium VEXT LIFE destination visible while shared utilities stay out of this reference layout. */
+#vextSidebar .nav.nav-life-entry{display:flex!important;}
