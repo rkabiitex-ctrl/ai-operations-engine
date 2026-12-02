@@ -211,3 +211,118 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){
  .sidebar .nav,.sidebar .workspace-switch{transition:none}
 }
+
+
+/* VEXT AI — dashboard-matched navigation skin */
+.sidebar{
+  width:250px;min-width:250px;flex:0 0 250px;
+  padding:25px 0 18px;
+  background:linear-gradient(180deg,#03132f 0%,#04112a 58%,#020d22 100%);
+  border-right:1px solid rgba(0,105,255,.42);
+  box-shadow:10px 0 32px rgba(0,55,150,.13);
+}
+.sidebar:after{
+  right:0;width:2px;height:100%;
+  background:linear-gradient(180deg,rgba(0,186,255,.82),rgba(0,91,255,.28) 55%,transparent);
+  box-shadow:0 0 12px rgba(0,145,255,.32);
+}
+.sidebar .brand{
+  margin:0 22px 0;gap:0;
+  font-size:28px;line-height:1.05;letter-spacing:-1.3px;
+  color:#f5f9ff;text-shadow:none;
+}
+.sidebar .brand:before{
+  content:"V";display:inline-grid;place-items:center;
+  width:43px;height:43px;margin-right:12px;
+  border:0;border-radius:0;background:none;box-shadow:none;
+  color:#12caff;font-size:43px;font-weight:950;font-style:italic;
+  line-height:1;text-shadow:0 0 17px rgba(0,179,255,.5);
+}
+.sidebar .brand span{color:#f5f9ff}
+.sidebar .tagline{
+  margin:2px 0 24px 65px;
+  font-size:9px;letter-spacing:.35px;font-weight:800;
+  color:#d7e6fb;
+}
+.sidebar .workspace-switcher{
+  margin:0 14px 14px;padding:4px;
+  border:1px solid rgba(40,123,220,.32);border-radius:11px;
+  background:rgba(0,12,34,.66);box-shadow:none;
+}
+.sidebar .workspace-switch{
+  min-height:34px;padding:8px 4px;border-radius:8px;
+  color:#a9c2e2;font-size:9px;letter-spacing:.35px;
+}
+.sidebar .workspace-switch.active{
+  color:#fff;border-color:rgba(0,160,255,.55);
+  background:linear-gradient(100deg,#087cff,#0750b7);
+  box-shadow:0 0 16px rgba(0,112,255,.24);
+}
+.sidebar .nav-label{
+  margin:18px 22px 8px;padding-top:0;
+  color:#9db8d9;font-size:11px;letter-spacing:.15px;
+  font-weight:650;text-transform:none;
+}
+.sidebar .nav-label:after{display:none}
+.sidebar .nav{
+  min-height:43px;margin:1px 0;padding:10px 22px;
+  gap:12px;border:0;border-left:3px solid transparent;
+  border-radius:0 22px 22px 0;
+  color:#e0eafa;font-size:13px;font-weight:550;
+  background:transparent;box-shadow:none;
+}
+.sidebar .nav:hover{
+  transform:none;color:#fff;
+  background:linear-gradient(90deg,rgba(0,105,255,.18),rgba(0,105,255,0));
+  border-color:transparent;border-left-color:rgba(0,170,255,.55);
+}
+.sidebar .nav.active{
+  padding-left:22px;color:#fff;
+  border:0;border-left:3px solid #34d9ff;
+  background:linear-gradient(90deg,#087bff 0%,#0750b5 88%,rgba(4,34,83,.1) 100%);
+  box-shadow:0 0 20px rgba(0,95,255,.2);
+}
+.sidebar .nav.nav-life-entry{
+  min-height:43px;margin:1px 0;padding:10px 22px;
+  border:0;border-left:3px solid transparent;border-radius:0 22px 22px 0;
+  background:transparent;box-shadow:none;
+}
+.sidebar .nav.nav-life-entry:hover,.sidebar .nav.nav-life-entry.active{
+  border-color:transparent;border-left-color:#34d9ff;
+  background:linear-gradient(90deg,#087bff 0%,#0750b5 88%,rgba(4,34,83,.1) 100%);
+  box-shadow:0 0 18px rgba(0,95,255,.18);
+}
+.sidebar .nav-life-icon{
+  width:22px;height:22px;flex:0 0 22px;
+  border:0;border-radius:0;background:none;box-shadow:none;
+  color:#45d8ff;font-size:18px;
+}
+.sidebar .nav-life-copy{display:block}
+.sidebar .nav-life-copy strong{font-size:13px;letter-spacing:0;font-weight:600}
+.sidebar .nav-life-copy small,.sidebar .nav-life-arrow{display:none}
+.sidebar .sidebar-product-divider{
+  margin:16px 22px 12px;height:1px;
+  background:rgba(40,132,225,.34);
+}
+.sidebar .sidebar-bottom{
+  margin:20px 12px 0;padding:15px 10px;
+  border:1px solid rgba(0,112,255,.35);border-radius:14px;
+  background:linear-gradient(145deg,rgba(0,39,100,.45),rgba(2,14,39,.9));
+  text-align:center;color:#bcd8fa;
+}
+.sidebar .sidebar-bottom .pill{
+  color:#eaf6ff;background:rgba(0,119,255,.22);
+  border-color:rgba(0,165,255,.4);
+}
+@media(max-width:900px){
+ .sidebar{width:220px;min-width:220px;flex:0 0 220px}
+}
+@media(max-width:760px){
+ .sidebar{width:100%;min-width:0;flex:0 0 auto;padding:18px 0 12px}
+ .sidebar .brand{margin-left:18px}
+ .sidebar .tagline{margin-left:61px}
+ .sidebar .nav{display:inline-flex;width:auto;border-radius:10px;padding:9px 12px}
+ .sidebar .nav.active{padding-left:12px}
+ .sidebar .nav-label{display:none}
+ .sidebar .sidebar-bottom{display:none}
+}
