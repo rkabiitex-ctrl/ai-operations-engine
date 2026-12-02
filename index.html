@@ -23,8 +23,7 @@
 <link rel="stylesheet" href="./assets/css/sales-intelligence.css">
 <link rel="stylesheet" href="./assets/css/billing.css">
 <link rel="stylesheet" href="./assets/css/dashboard-reference.css?v=20261201-ceo-clean2">
-<link rel="stylesheet" href="./assets/css/vext-cosmic-system.css?v=20261202-cosmic-dashboard">
-<link rel="stylesheet" href="./assets/css/vext-command-centre.css?v=20261202-live-command-centre">
+<link rel="stylesheet" href="./assets/css/vext-cosmic-system.css?v=20261202-cosmic-global">
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js" defer></script>
 
 </head>
@@ -132,33 +131,40 @@
 </div>
 
 <section class="page active" id="dashboard" aria-label="VEXT AI Global Command Centre">
- <section class="vext-command-hero">
-  <div><span class="vext-command-eyebrow">VEXT AI / GLOBAL COMMAND CENTRE</span><h2>Intelligence in motion.</h2><p>Your business operations, AI missions and growth signals — in one command view.</p>
-   <div class="vext-command-actions"><button class="primary" type="button" onclick="navigate('nexus')">Open NEXUS <span aria-hidden="true">↗</span></button><button class="secondary" type="button" onclick="navigate('analytics')">View analytics</button></div>
-  </div><div class="vext-command-orbit" aria-hidden="true"><div class="vext-orbit-ring ring-one"></div><div class="vext-orbit-ring ring-two"></div><div class="vext-orbit-globe">✦</div><span class="orbit-star star-a">✧</span><span class="orbit-star star-b">✦</span><span class="orbit-star star-c">✧</span></div>
- </section>
- <div class="vext-command-section-head"><div><span class="vext-command-eyebrow">BUSINESS PERFORMANCE</span><h2>Overview</h2></div><button class="secondary vext-small-action" type="button" onclick="navigate('leads')">Manage clients ↗</button></div>
- <div class="stats vext-command-stats">
-  <article class="card vext-metric-card"><div class="vext-metric-label"><span class="vext-metric-dot"></span> CLIENTS</div><strong class="vext-metric-value" id="statLeads">0</strong><span class="vext-metric-note">Saved client records</span></article>
-  <article class="card vext-metric-card"><div class="vext-metric-label"><span class="vext-metric-dot cyan"></span> INVOICES</div><strong class="vext-metric-value" id="statInvoices">0</strong><span class="vext-metric-note">Invoices created</span></article>
-  <article class="card vext-metric-card"><div class="vext-metric-label"><span class="vext-metric-dot blue"></span> INVOICED VALUE</div><strong class="vext-metric-value" id="statRevenue">$0</strong><span class="vext-metric-note">Selected currency total</span></article>
-  <article class="card vext-metric-card"><div class="vext-metric-label"><span class="vext-metric-dot green"></span> PAID INVOICES</div><strong class="vext-metric-value" id="statPaid">0</strong><span class="vext-metric-note">Marked as paid</span></article>
+ <div class="vext-dashboard-artboard" aria-label="VEXT AI dashboard">
+  <img class="vext-dashboard-artwork" src="./VEXT%20AI%20Global%20Command%20Centre%20Dashboard.png" alt="VEXT AI Global Command Centre dashboard reference artwork" fetchpriority="high">
+  <img class="vext-dashboard-ceo-photo" src="./ChatGPT%20Image%20Mar%2019%2C%202026%2C%2004_05_44%20PM.png" alt="VEXT AI CEO profile" loading="eager">
+  <nav class="vext-dashboard-hotspots" aria-label="Dashboard navigation and actions">
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:11.5%;--w:15.8%;--h:5.5%" type="button" onclick="navigate('dashboard')" aria-label="Dashboard"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:17.8%;--w:15.8%;--h:5.4%" type="button" onclick="navigate('ai')" aria-label="AI Workspace"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:23%;--w:15.8%;--h:5.3%" type="button" onclick="navigate('chat')" aria-label="VEXT AI Chat"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:28.5%;--w:15.8%;--h:5.5%" type="button" onclick="navigate('support')" aria-label="Sales Agent"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:34%;--w:15.8%;--h:5.5%" type="button" onclick="navigate('employees')" aria-label="AI Employees"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:39.3%;--w:15.8%;--h:5.4%" type="button" onclick="navigate('leads')" aria-label="Client Management"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:44.5%;--w:15.8%;--h:5.5%" type="button" onclick="navigate('invoices')" aria-label="Invoices"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:54.2%;--w:15.8%;--h:5.4%" type="button" onclick="navigate('analytics')" aria-label="Analytics"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:59.5%;--w:15.8%;--h:5.5%" type="button" onclick="navigate('audit')" aria-label="Audit Centre"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:64.5%;--w:15.8%;--h:5.5%" type="button" onclick="navigate('settings')" aria-label="Settings"></button>
+   <button class="vext-dashboard-hit" style="--x:0.5%;--y:69.7%;--w:15.8%;--h:5.5%" type="button" onclick="navigate('pricing')" aria-label="Pricing"></button>
+   <button class="vext-dashboard-hit" style="--x:20%;--y:25%;--w:18%;--h:5.5%" type="button" onclick="navigate('nexus')" aria-label="Open NEXUS Mission Control"></button>
+   <button class="vext-dashboard-hit" style="--x:54%;--y:43%;--w:43%;--h:29%" type="button" onclick="navigate('nexus')" aria-label="Open NEXUS Mission Control"></button>
+   <button class="vext-dashboard-hit" style="--x:13.5%;--y:75%;--w:25%;--h:20%" type="button" onclick="navigate('employees')" aria-label="Manage AI Employees"></button>
+   <button class="vext-dashboard-hit" style="--x:39%;--y:75%;--w:29%;--h:20%" type="button" onclick="navigate('analytics')" aria-label="View recent activity"></button>
+   <button class="vext-dashboard-hit" style="--x:69%;--y:80%;--w:29%;--h:14%" type="button" onclick="navigate('invoices')" aria-label="Quick action: Create Invoice"></button>
+   <button class="vext-dashboard-hit" style="--x:79%;--y:80%;--w:9%;--h:14%" type="button" onclick="navigate('leads')" aria-label="Quick action: Add Client"></button>
+   <button class="vext-dashboard-hit" style="--x:88%;--y:80%;--w:10%;--h:14%" type="button" onclick="navigate('support')" aria-label="Quick action: Launch Sales Agent"></button>
+   <button class="vext-dashboard-hit" style="--x:69%;--y:88%;--w:10%;--h:8%" type="button" onclick="navigate('analytics')" aria-label="Quick action: View Analytics"></button>
+   <button class="vext-dashboard-hit" style="--x:79%;--y:88%;--w:9%;--h:8%" type="button" onclick="navigate('leads')" aria-label="Quick action: Manage Leads"></button>
+   <button class="vext-dashboard-hit" style="--x:88%;--y:88%;--w:10%;--h:8%" type="button" onclick="navigate('chat')" aria-label="Quick action: Open AI Chat"></button>
+   <button class="vext-dashboard-hit" style="--x:78%;--y:0.5%;--w:5%;--h:7%" type="button" onclick="document.getElementById('notificationBell')?.click()" aria-label="Notifications"></button>
+  </nav>
  </div>
- <div class="vext-command-section-head"><div><span class="vext-command-eyebrow">AI OPERATIONS</span><h2>NEXUS mission control</h2></div><button class="secondary vext-small-action" type="button" onclick="navigate('nexus')">Manage missions ↗</button></div>
- <div class="vext-mission-grid">
-  <article class="card vext-mission-card"><span>ACTIVE</span><strong id="missionActiveCount">0</strong><small>Running assignments</small></article>
-  <article class="card vext-mission-card"><span>REVIEW</span><strong id="missionReviewCount">0</strong><small>Awaiting your decision</small></article>
-  <article class="card vext-mission-card"><span>COMPLETED TODAY</span><strong id="missionCompletedCount">0</strong><small>Completed assignments</small></article>
+ <div class="vext-dashboard-live-data" aria-hidden="true">
+  <span id="statLeads">0</span><span id="statInvoices">0</span><span id="statRevenue">$0</span><span id="statPaid">0</span>
+  <span id="missionActiveCount">0</span><span id="missionReviewCount">0</span><span id="missionCompletedCount">0</span>
+  <span id="missionRecentLabel">No assignments yet</span><div id="missionRecentList"></div>
+  <div id="dashboardSalesSnapshot"></div><div id="dashboardRecentClients"></div><div id="activityFeed"></div>
  </div>
- <div class="vext-command-content-grid">
-  <article class="card vext-command-panel vext-missions-panel"><div class="vext-panel-heading"><div><span class="vext-command-eyebrow">RECENT AI WORK</span><h3>Latest missions</h3></div><span class="vext-live-tag"><i></i> LIVE DATA</span></div><div class="vext-panel-subtitle" id="missionRecentLabel">No assignments yet</div><div id="missionRecentList" class="vext-mission-list"></div></article>
-  <article class="card vext-command-panel"><div class="vext-panel-heading"><div><span class="vext-command-eyebrow">REVENUE SIGNALS</span><h3>Sales snapshot</h3></div><button class="vext-icon-link" type="button" onclick="navigate('invoices')" aria-label="Open invoices">↗</button></div><div id="dashboardSalesSnapshot" class="vext-sales-snapshot"></div></article>
- </div>
- <div class="vext-command-content-grid vext-lower-grid">
-  <article class="card vext-command-panel"><div class="vext-panel-heading"><div><span class="vext-command-eyebrow">RELATIONSHIPS</span><h3>Recent clients</h3></div><button class="vext-icon-link" type="button" onclick="navigate('leads')" aria-label="Open client management">↗</button></div><div id="dashboardRecentClients" class="vext-client-list"></div></article>
-  <article class="card vext-command-panel"><div class="vext-panel-heading"><div><span class="vext-command-eyebrow">SYSTEM ACTIVITY</span><h3>Activity stream</h3></div><span class="vext-live-tag"><i></i> RECENT</span></div><div id="activityFeed" class="vext-activity-list"></div></article>
- </div>
- <div class="vext-command-quick-actions"><span>QUICK ACTIONS</span><button type="button" onclick="navigate('leads')">＋ Add client</button><button type="button" onclick="navigate('invoices')">＋ Create invoice</button><button type="button" onclick="navigate('chat')">✧ Ask VEXT AI</button><button type="button" onclick="navigate('analytics')">▥ Analytics</button></div>
 </section>
 <section class="page" id="nexus">
  <div class="nexus-hero"><div><span class="nexus-kicker">VEXT AI / CENTRAL INTELLIGENCE</span><h2>Meet VEXT NEXUS.</h2><p>One command centre for specialised AI employees. Assign a task, choose the right specialist and review the work before using it. NEXUS uses your existing VEXT AI intelligence service.</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:17px"><span class="pill">✦ AI coordination</span><span class="pill">Human review</span><span class="pill">Private workspace</span></div></div><div class="nexus-orb" aria-hidden="true">✧</div></div>
