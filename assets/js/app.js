@@ -235,6 +235,7 @@ function navigate(page){
 }
 applyVextWorkspace("business");
 document.querySelectorAll(".nav[data-page]").forEach(n=>n.addEventListener("click",()=>navigate(n.dataset.page)));
+document.getElementById("vextSidebarLogout")?.addEventListener("click",()=>document.getElementById("vextAuthLogout")?.click());
 $( "openSalesEmployee" ).addEventListener("click",()=>navigate("support"));
 
 $( "openCustomerSupport" ).addEventListener("click",()=>{navigate("customer-support");renderCustomerSupportChat();});
