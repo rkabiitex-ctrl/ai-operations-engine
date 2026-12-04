@@ -634,3 +634,82 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
 
 /* Keep the premium VEXT LIFE destination visible while shared utilities stay out of this reference layout. */
 #vextSidebar .nav.nav-life-entry{display:flex!important;}
+
+
+/* SIDEBAR — render the approved reference artwork itself, with live controls layered over it. */
+#vextSidebar{
+  position:relative!important;display:block!important;flex:0 0 250px!important;
+  width:250px!important;min-width:250px!important;max-width:250px!important;
+  height:100vh!important;min-height:100vh!important;max-height:100vh!important;
+  overflow:hidden!important;padding:0!important;margin:0!important;
+  border:0!important;border-right:1px solid rgba(0,155,255,.55)!important;
+  background:#020d28!important;box-shadow:8px 0 30px rgba(0,80,220,.14)!important;
+}
+#vextSidebar:before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:url("../../VEXT%20AI%20Futuristic%20Dashboard%20Sidebar.png");
+  background-repeat:no-repeat;background-position:center center;
+  background-size:217% 100%;
+}
+#vextSidebar:after{display:none!important}
+#vextSidebar>.brand,#vextSidebar>.tagline,#vextSidebar>.nav-label,
+#vextSidebar>.sidebar-product-divider,#vextSidebar>.sidebar-bottom{display:none!important}
+#vextSidebar .vext-workspace-picker{
+  position:absolute!important;z-index:3;top:9.1%;left:8%;width:84%;height:4.8%;
+  display:block!important;margin:0!important;padding:0!important;
+  border:0!important;border-radius:12px!important;background:transparent!important;
+  box-shadow:none!important;
+}
+#vextSidebar .vext-workspace-picker .workspace-picker-icon,
+#vextSidebar .vext-workspace-picker .workspace-picker-chevron{display:none!important}
+#vextSidebar .vext-workspace-picker select,
+#vextSidebar .vext-workspace-picker .workspace-switch{
+  position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+  min-height:0!important;margin:0!important;padding:0 12px!important;
+  appearance:none!important;-webkit-appearance:none!important;
+  opacity:0!important;cursor:pointer!important;
+}
+#vextSidebar>.nav[data-page]{
+  position:absolute!important;z-index:2;display:block!important;
+  left:3.5%;width:93%;height:4.6%;min-height:0!important;
+  margin:0!important;padding:0!important;border:0!important;border-radius:12px!important;
+  background:transparent!important;box-shadow:none!important;
+  color:transparent!important;font-size:0!important;line-height:0!important;
+  overflow:hidden!important;cursor:pointer!important;transform:none!important;
+}
+#vextSidebar>.nav[data-page]:hover,
+#vextSidebar>.nav[data-page]:focus-visible,
+#vextSidebar>.nav[data-page].active{
+  background:rgba(0,151,255,.09)!important;
+  border:1px solid rgba(31,201,255,.22)!important;
+  box-shadow:0 0 18px rgba(0,160,255,.12)!important;
+  outline:none!important;
+}
+#vextSidebar>.nav[data-page="dashboard"]{top:15.0%;height:5.0%}
+#vextSidebar>.nav[data-page="ai"]{top:20.2%}
+#vextSidebar>.nav[data-page="chat"]{top:24.9%}
+#vextSidebar>.nav[data-page="support"]{top:29.1%}
+#vextSidebar>.nav[data-page="employees"]{top:33.3%}
+#vextSidebar>.nav[data-page="leads"]{top:37.3%}
+#vextSidebar>.nav[data-page="invoices"]{top:41.5%}
+#vextSidebar>.nav[data-page="analytics"]{top:47.3%}
+#vextSidebar>.nav[data-page="audit"]{top:51.4%}
+#vextSidebar>.nav[data-page="settings"]{top:55.4%}
+#vextSidebar>.nav[data-page="pricing"]{top:59.3%}
+#vextSidebar>.nav[data-page="life"]{
+  top:63.1%;left:3.5%;width:93%;height:9.8%;
+  border-radius:18px!important;
+}
+#vextSidebar>.nav[data-page="nexus"],
+#vextSidebar>.nav[data-page="sales-intelligence"],
+#vextSidebar>.nav[data-page="customer-support"],
+#vextSidebar>.nav[data-page="marketing"],
+#vextSidebar>.nav[data-page="automation"],
+#vextSidebar>.nav[data-page="intelligence"]{display:none!important}
+#vextSidebar>.nav[data-page]:focus-visible{outline:2px solid #55e5ff!important;outline-offset:-3px!important}
+@media(max-width:900px){
+  #vextSidebar{flex:0 0 250px!important;width:250px!important;min-width:250px!important;height:100vh!important}
+}
+@media(max-width:760px){
+  #vextSidebar{flex:0 0 250px!important;width:250px!important;min-width:250px!important;height:100vh!important;min-height:100vh!important}
+}
