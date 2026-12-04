@@ -713,3 +713,6 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
 @media(max-width:760px){
   #vextSidebar{flex:0 0 250px!important;width:250px!important;min-width:250px!important;height:100vh!important;min-height:100vh!important}
 }
+
+/* Preserve the app's workspace visibility logic above the image hotspots. */
+#vextSidebar>.nav[hidden]{display:none!important}
