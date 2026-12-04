@@ -716,3 +716,16 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
 
 /* Preserve the app's workspace visibility logic above the image hotspots. */
 #vextSidebar>.nav[hidden]{display:none!important}
+
+/* Logout control sits directly over the Logout action in the reference artwork. */
+#vextSidebar>.vext-sidebar-logout{
+  position:absolute!important;z-index:4;top:78.2%;left:68.5%;width:28%;height:6.5%;
+  display:block!important;margin:0!important;padding:0!important;
+  border:0!important;border-radius:10px!important;background:transparent!important;
+  box-shadow:none!important;cursor:pointer!important;
+}
+#vextSidebar>.vext-sidebar-logout:hover,
+#vextSidebar>.vext-sidebar-logout:focus-visible{
+  background:rgba(0,151,255,.10)!important;
+  outline:1px solid rgba(46,207,255,.55)!important;outline-offset:-2px!important;
+}
