@@ -729,3 +729,17 @@ button:focus-visible{outline:2px solid #5ce6ff;outline-offset:3px}
   background:rgba(0,151,255,.10)!important;
   outline:1px solid rgba(46,207,255,.55)!important;outline-offset:-2px!important;
 }
+
+
+/* FINAL SIDEBAR ALIGNMENT — the reference image already contains the LIFE card and account footer.
+   Keep the real buttons as invisible hit areas so their labels are not painted twice. */
+#vextSidebar>.nav[data-page="life"]{
+  top:73.2%!important;left:3.5%!important;width:93%!important;height:12.2%!important;
+  color:transparent!important;font-size:0!important;
+}
+#vextSidebar>.nav[data-page="life"]>*{
+  display:none!important;visibility:hidden!important;opacity:0!important;
+}
+#vextSidebar>.vext-sidebar-logout{
+  top:90.8%!important;left:64%!important;width:33%!important;height:7.4%!important;
+}
