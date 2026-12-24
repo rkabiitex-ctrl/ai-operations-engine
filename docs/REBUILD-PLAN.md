@@ -149,3 +149,17 @@ Gate: security review, billing test, backup/restore test, support readiness, and
 6. Produce a migration inventory and screen-by-screen rebuild specification.
 
 No production files, customer records, database tables, or live billing settings should be deleted or replaced as part of this planning document.
+
+
+## Product direction amendment — 24 December 2026
+
+The approved product scope has been broadened and this amendment supersedes any earlier wording in this plan that describes hotels as the sole initial customer segment or limits the long-term product to hospitality.
+
+- Target customers: individuals, small businesses, and large enterprises.
+- Experience: simple for beginners, with progressive access to powerful professional and enterprise controls.
+- AI: embedded across almost every major feature, with permission-aware context, usage controls, transparent sources, and human approval for consequential actions.
+- Architecture: one global SaaS product with a shared core, flexible individual/business/enterprise workspace hierarchy, and optional industry packs.
+- Hospitality remains a possible early validation cohort, not a hard-coded product boundary.
+- The detailed feature architecture, target data model, logical service layers, release scope, and acceptance criteria are defined in [VEXT-PRODUCT-DEVELOPMENT-SPEC.md](VEXT-PRODUCT-DEVELOPMENT-SPEC.md). That specification is the source of truth where older planning language conflicts with it.
+
+The MVP remains deliberately narrow: secure workspaces, enquiry capture and inbox, CRM, pipeline, tasks, operational overview, basic embedded AI, audit history, and export. Enterprise-specific capabilities and broad industry expansion are delivered in later phases.
